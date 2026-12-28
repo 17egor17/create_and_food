@@ -13,10 +13,7 @@
   ],
   "result": {
     "item": "create:copper_nugget",
-    "count": 3,
-    "nbt": {
-      "deg": 1033.4
-    }
+    "count": 3
   },
   "comment_time": "min 200 time",
   "time": 600,

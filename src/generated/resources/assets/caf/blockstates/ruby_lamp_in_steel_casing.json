@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "caf:block/ruby_lamp_in_steel_casing_off"
+    },
+    "lit=true": {
+      "model": "caf:block/ruby_lamp_in_steel_casing_on"
+    }
+  }
+}

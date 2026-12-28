@@ -24,15 +24,17 @@ public class MarbleFurnaceRecipe implements Recipe<SimpleContainer> {
     protected final ResourceLocation id;
     protected final NonNullList<Ingredient> inputItems;
     protected final ItemStack output;
+    protected float resultHasDegree;
     protected int time;
     protected CAFDegreeUnits deg;
     protected float experience;
 
-    public MarbleFurnaceRecipe(ResourceLocation id, ItemStack output,
+    public MarbleFurnaceRecipe(ResourceLocation id, ItemStack output, float resultHasDegree,
                                NonNullList<Ingredient> recipeItems, int time, CAFDegreeUnits deg, float experience) {
         this.id = id;
         this.inputItems = recipeItems;
         this.output = output;
+        this.resultHasDegree = resultHasDegree;
         this.time = time;
         this.deg = deg;
         this.experience = experience;
@@ -87,6 +89,10 @@ public class MarbleFurnaceRecipe implements Recipe<SimpleContainer> {
         return output.copy();
     }
 
+    public float getResultDegree() {
+        return resultHasDegree;
+    }
+
     @Override
     public ResourceLocation getId() {
         return id;
@@ -121,11 +127,17 @@ public class MarbleFurnaceRecipe implements Recipe<SimpleContainer> {
                 throw new JsonParseException("Too many ingredients for blasting recipe! The max is 3");
             } else {
                 ItemStack output = ShapedRecipe.itemStackFromJson(GsonHelper.getAsJsonObject(json, "result"));
+                boolean resultHasNBT = GsonHelper.getAsJsonObject(json, "result").has("nbt");
+                float resultHasDegree = 0;
+                if (resultHasNBT) {
+                    resultHasDegree = GsonHelper.getAsFloat(GsonHelper.getAsJsonObject(json, "result")
+                            .getAsJsonObject("nbt"), "deg");
+                }
                 int time = GsonHelper.getAsInt(json, "time", 300);
                 CAFDegreeUnits deg = CAFDegreeUnits.fromJson(json);
                 float experience = GsonHelper.getAsFloat(json, "experience", 0.0F);
 
-                return new MarbleFurnaceRecipe(id, output, inputs, time, deg, experience);
+                return new MarbleFurnaceRecipe(id, output, resultHasDegree, inputs, time, deg, experience);
             }
         }
 
@@ -153,10 +165,11 @@ public class MarbleFurnaceRecipe implements Recipe<SimpleContainer> {
             }
 
             ItemStack output = buf.readItem();
+            float resultHasDegree = buf.readFloat();
             int time = buf.readVarInt();
             CAFDegreeUnits deg = CAFDegreeUnits.fromNetwork(buf);
             float experience = buf.readFloat();
-            return new MarbleFurnaceRecipe(id, output, inputs, time, deg, experience);
+            return new MarbleFurnaceRecipe(id, output, resultHasDegree, inputs, time, deg, experience);
         }
 
         @Override
@@ -167,6 +180,7 @@ public class MarbleFurnaceRecipe implements Recipe<SimpleContainer> {
             }
 
             buf.writeItemStack(recipe.getResultItem(), false);
+            buf.writeFloat(recipe.getResultDegree());
             buf.writeVarInt(recipe.time);
             CAFDegreeUnits.toNetwork(buf, recipe.deg);
             buf.writeFloat(recipe.experience);

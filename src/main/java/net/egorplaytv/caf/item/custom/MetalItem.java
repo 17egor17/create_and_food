@@ -32,20 +32,20 @@ import java.util.List;
 
 public class MetalItem extends Item implements IMetalItem, ITickableItem {
     private final CAFDegreeUnits meltingPoint;
-    protected int heatingSpeed;
+    protected float heatingSpeed;
     protected Metals metalType;
     private int radiationTick;
     public static final String TAG_DEGREE = "deg";
     public static final String TAG_PREVENT_MAGNET = "PreventRemoteMovement";
     private boolean defaultDegSet = true;
 
-    public MetalItem(float meltingPoint, MetalItem.Type type, Metals metalType, Properties pProperties) {
+    public MetalItem(MetalItem.Type type, Metals metalType, Properties pProperties) {
         super(pProperties);
-        this.meltingPoint = new CAFDegreeUnits(meltingPoint);
+        this.meltingPoint = metalType.getMeltingPoint();
         switch (type) {
-            case RAW, CRASHED_RAW, PIECE -> this.heatingSpeed = 2;
-            case INGOT, SHEET -> this.heatingSpeed = 1;
-            case NUGGET, COIN, DUST -> this.heatingSpeed = 3;
+            case RAW, CRASHED_RAW, PIECE, KEY -> this.heatingSpeed = 1.5F;
+            case INGOT, SHEET -> this.heatingSpeed = 1F;
+            case NUGGET, COIN, DUST -> this.heatingSpeed = 3F;
         }
         this.metalType = metalType;
         ModItemModelsProperties.registerMetalItem(this, metalType);
@@ -57,6 +57,7 @@ public class MetalItem extends Item implements IMetalItem, ITickableItem {
             pTooltip.add(TextUtils.getToolTipTranslation("doesnt_despawn"));
             if (metal.metalType == Metals.URANIUM)
                 pTooltip.add(TextUtils.getToolTipTranslation("ingot.radiation"));
+
             if (CAFConfigs.common().gameSettings.unitsOfMeasurement.get() == DegreeUnits.DEGREES_CELSIUS) {
                 pTooltip.add(TextUtils.getToolTipTranslation("degreesC", meltingPoint.getDegreeInC()));
             } else if (CAFConfigs.common().gameSettings.unitsOfMeasurement.get() == DegreeUnits.DEGREES_FAHRENHEIT) {
@@ -164,7 +165,7 @@ public class MetalItem extends Item implements IMetalItem, ITickableItem {
     }
 
 
-    public int getHeatingSpeed() {
+    public float getHeatingSpeed() {
         return heatingSpeed;
     }
 
@@ -225,6 +226,6 @@ public class MetalItem extends Item implements IMetalItem, ITickableItem {
     }
 
     public enum Type {
-        RAW, CRASHED_RAW, INGOT, NUGGET, SHEET, PIECE, COIN, DUST
+        RAW, CRASHED_RAW, INGOT, NUGGET, SHEET, PIECE, COIN, DUST, KEY
     }
 }

@@ -60,21 +60,19 @@ public class CAFBlockTagsProvider extends TagsProvider<Block> {
                 .add(CAFBlocks.STEEL_ENCASED_STEEL_SHAFT.get()).add(CAFBlocks.STEEL_COGWHEEL.get())
                 .add(CAFBlocks.STEEL_ENCASED_STEEL_COGWHEEL.get()).add(CAFBlocks.LARGE_STEEL_COGWHEEL.get())
                 .add(CAFBlocks.STEEL_ENCASED_LARGE_STEEL_COGWHEEL.get()).add(CAFBlocks.STEEL_DOOR.get())
-                .add(CAFBlocks.STEEL_LAMP_BLOCK.get()).add(CAFBlocks.RUBY_ORE.get())
+                .add(CAFBlocks.RUBY_LAMP_IN_STEEL_CASING.get()).add(CAFBlocks.RUBY_ORE.get())
                 .add(CAFBlocks.DEEPSLATE_RUBY_ORE.get()).add(CAFBlocks.RUBY_BLOCK.get())
                 .add(CAFBlocks.RAW_RUBY_BLOCK.get()).add(CAFBlocks.TANTALUM_ORE.get())
                 .add(CAFBlocks.BLACKSTONE_TANTALUM_ORE.get()).add(CAFBlocks.RAW_TANTALUM_BLOCK.get())
                 .add(CAFBlocks.STONE_TANTALUM_ORE.get()).add(CAFBlocks.TUNGSTEN_ORE.get())
                 .add(CAFBlocks.STONE_TUNGSTEN_ORE.get()).add(CAFBlocks.DEEPSLATE_TUNGSTEN_ORE.get())
-                .add(CAFBlocks.RAW_TUNGSTEN_BLOCK.get()).add(CAFBlocks.NIXIE_VASE.get())
-                .add(CAFBlocks.NIXIE_VASE_PERLIN_PINK.get()).add(CAFBlocks.NIXIE_VASE_BLACK_GALAXY.get())
-                .add(CAFBlocks.FERMENTATION_BARREL.get()).add(CAFBlocks.SCALES.get())
-                .add(CAFBlocks.MECHANICAL_BLENDER.get()).addTag(CAFTags.Blocks.modTag("shingles/black_packed_mud"))
-                .addTag(CAFTags.Blocks.modTag("shingles/blue_packed_mud")).addTag(CAFTags.Blocks.modTag("shingles/cyan_packed_mud"))
-                .addTag(CAFTags.Blocks.modTag("shingles/gray_packed_mud")).addTag(CAFTags.Blocks.modTag("shingles/green_packed_mud"))
-                .addTag(CAFTags.Blocks.modTag("shingles/orange_packed_mud")).addTag(CAFTags.Blocks.modTag("shingles/red_packed_mud"))
-                .addTag(CAFTags.Blocks.modTag("shingles/packed_mud")).addTag(CAFTags.Blocks.modTag("shingles/white_packed_mud"))
-                .addTag(CAFTags.Blocks.modTag("shingles/yellow_packed_mud"));
+                .add(CAFBlocks.RAW_TUNGSTEN_BLOCK.get()).add(CAFBlocks.FERMENTATION_BARREL.get())
+                .add(CAFBlocks.SCALES.get()).add(CAFBlocks.MECHANICAL_BLENDER.get())
+                .addTag(CAFTags.Blocks.modTag("shingles/black_packed_mud")).addTag(CAFTags.Blocks.modTag("shingles/blue_packed_mud"))
+                .addTag(CAFTags.Blocks.modTag("shingles/cyan_packed_mud")).addTag(CAFTags.Blocks.modTag("shingles/gray_packed_mud"))
+                .addTag(CAFTags.Blocks.modTag("shingles/green_packed_mud")).addTag(CAFTags.Blocks.modTag("shingles/orange_packed_mud"))
+                .addTag(CAFTags.Blocks.modTag("shingles/red_packed_mud")).addTag(CAFTags.Blocks.modTag("shingles/packed_mud"))
+                .addTag(CAFTags.Blocks.modTag("shingles/white_packed_mud")).addTag(CAFTags.Blocks.modTag("shingles/yellow_packed_mud"));
         this.tag(BlockTags.MINEABLE_WITH_SHOVEL)
                 .add(CAFBlocks.UNBAKED_PACKED_MUD.get()).add(CAFBlocks.FARMLAND_SUMP_SAND.get())
                 .add(CAFBlocks.FARMLAND_SUMP_RED_SAND.get()).add(CAFBlocks.FARMLAND_SUMP_RICH_SOIL.get())
@@ -93,7 +91,7 @@ public class CAFBlockTagsProvider extends TagsProvider<Block> {
         this.tag(BlockTags.LOGS_THAT_BURN).addTag(CAFTags.Blocks.ALMOND_LOGS);
         this.tag(BlockTags.NEEDS_IRON_TOOL)
                 .add(CAFBlocks.RUBY_ORE.get()).add(CAFBlocks.DEEPSLATE_RUBY_ORE.get())
-                .add(CAFBlocks.STEEL_LAMP_BLOCK.get()).add(CAFBlocks.RUBY_BLOCK.get())
+                .add(CAFBlocks.RUBY_LAMP_IN_STEEL_CASING.get()).add(CAFBlocks.RUBY_BLOCK.get())
                 .add(CAFBlocks.RAW_RUBY_BLOCK.get());
         this.tag(BlockTags.PLANKS).add(CAFBlocks.ALMOND_PLANKS.get());
         this.tag(BlockTags.SAPLINGS).add(CAFBlocks.ALMOND_SAPLING.get());

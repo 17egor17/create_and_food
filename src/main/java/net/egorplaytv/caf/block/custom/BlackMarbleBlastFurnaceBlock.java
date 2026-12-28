@@ -31,10 +31,10 @@ import org.jetbrains.annotations.Nullable;
 
 import java.util.Random;
 
-public class MarbleBlastFurnaceBlock extends BaseEntityBlock {
+public class BlackMarbleBlastFurnaceBlock extends BaseEntityBlock {
     public static final DirectionProperty FACING = BlockStateProperties.HORIZONTAL_FACING;
     public static final BooleanProperty LIT = BlockStateProperties.LIT;
-    public MarbleBlastFurnaceBlock(Properties pProperties) {
+    public BlackMarbleBlastFurnaceBlock(Properties pProperties) {
         super(pProperties);
         this.registerDefaultState(this.stateDefinition.any()
                 .setValue(FACING, Direction.NORTH).setValue(LIT, Boolean.valueOf(false)));
@@ -102,7 +102,7 @@ public class MarbleBlastFurnaceBlock extends BaseEntityBlock {
     @Nullable
     @Override
     public BlockEntity newBlockEntity(BlockPos pPos, BlockState pState) {
-        return new MarbleBlastFurnaceBlockEntity(pPos, pState);
+        return new MarbleBlastFurnaceBlockEntity(pPos, pState, false, false);
     }
 
     public void animateTick(BlockState pState, Level pLevel, BlockPos pPos, Random pRand) {

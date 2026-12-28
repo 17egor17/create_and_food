@@ -18,15 +18,13 @@ public class CAFBlockStateProperties {
     public static final EnumProperty<WorktableType> WORKTABLE_TYPE =
             EnumProperty.create("type", WorktableType.class);
 
-    public static final EnumProperty<CombiSteamerBaseBlockType> CSType =
-            EnumProperty.create("type", CombiSteamerBaseBlockType.class);
-
-    public static final BooleanProperty COMPLETED = BooleanProperty.create("completed");
-
     public static final int MAX_AGE_14 = 14;
     public static final IntegerProperty AGE_14 = IntegerProperty.create("age",0,14);
 
     public static final IntegerProperty COUNT = IntegerProperty.create("count", 0, 5);
 
     public static final BooleanProperty LOCKED = BooleanProperty.create("locked");
+
+    public static final BooleanProperty ASSEMBLED = BooleanProperty.create("assembled");
+    public static final IntegerProperty SLOT = IntegerProperty.create("slot", 0, 15);
 }

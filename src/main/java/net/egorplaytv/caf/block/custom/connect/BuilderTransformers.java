@@ -20,7 +20,6 @@ import com.tterrag.registrate.util.DataIngredient;
 import com.tterrag.registrate.util.nullness.NonNullUnaryOperator;
 import net.egorplaytv.caf.CreateAndFood;
 import net.egorplaytv.caf.block.custom.combi_steamer.CombiSteamerCasingBlock;
-import net.egorplaytv.caf.block.praperties.CombiSteamerBaseBlockType;
 import net.egorplaytv.caf.data.CAFRegistrate;
 import net.minecraft.client.renderer.RenderType;
 import net.minecraft.core.Direction;
@@ -33,6 +32,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.material.Material;
 import net.minecraft.world.level.material.MaterialColor;
 import net.minecraftforge.client.model.generators.ConfiguredModel;
@@ -70,73 +70,9 @@ public class BuilderTransformers {
                 .blockstate((c, p) ->
                         p.getVariantBuilder(c.get()).forAllStates(state -> {
                             Direction facing = state.getValue(CombiSteamerCasingBlock.FACING);
-                            CombiSteamerBaseBlockType type = state.getValue(CombiSteamerCasingBlock.TYPE);
-                            boolean isCompleted = state.getValue(CombiSteamerCasingBlock.COMPLETED);
-                            if (type == CombiSteamerBaseBlockType.CS_B_L) {
-                                if (isCompleted) {
-                                    if (facing == Direction.NORTH) {
-                                        return ConfiguredModel.builder()
-                                                .modelFile(p.models().withExistingParent(c.get().getRegistryName().getPath() + "_b_l_north",
-                                                        new ResourceLocation(MOD_ID, "custom/block/combi_steamer/" + c.get().getRegistryName().getPath() + "_b_l")))
-                                                .build();
-                                    } else if (facing == Direction.SOUTH) {
-                                        return ConfiguredModel.builder()
-                                                .modelFile(p.models().withExistingParent(c.get().getRegistryName().getPath() + "_b_l_south",
-                                                        new ResourceLocation(MOD_ID, "custom/block/combi_steamer/" + c.get().getRegistryName().getPath() + "_b_l")))
-                                                .rotationY(180)
-                                                .build();
-                                    } else if (facing == Direction.EAST) {
-                                        return ConfiguredModel.builder()
-                                                .modelFile(p.models().withExistingParent(c.get().getRegistryName().getPath() + "_b_l_east",
-                                                        new ResourceLocation(MOD_ID, "custom/block/combi_steamer/" + c.get().getRegistryName().getPath() + "_b_l")))
-                                                .rotationY(90)
-                                                .build();
-                                    } else {
-                                        return ConfiguredModel.builder()
-                                                .modelFile(p.models().withExistingParent(c.get().getRegistryName().getPath() + "_b_l_west",
-                                                        new ResourceLocation(MOD_ID, "custom/block/combi_steamer/" + c.get().getRegistryName().getPath() + "_b_l")))
-                                                .rotationY(270)
-                                                .build();
-                                    }
-                                } else {
-                                    return ConfiguredModel.builder()
-                                            .modelFile(p.models().cubeAll(c.get().getRegistryName().getPath(),
-                                                    new ResourceLocation(MOD_ID, "block/" + c.get().getRegistryName().getPath())))
-                                            .build();
-                                }
-                            } else if (type == CombiSteamerBaseBlockType.CS_B_U) {
-                                if (isCompleted) {
-                                    if (facing == Direction.NORTH) {
-                                        return ConfiguredModel.builder()
-                                                .modelFile(p.models().withExistingParent(c.get().getRegistryName().getPath() + "_b_u_north",
-                                                        new ResourceLocation(MOD_ID, "custom/block/combi_steamer/" + c.get().getRegistryName().getPath() + "_b_u")))
-                                                .build();
-                                    } else if (facing == Direction.SOUTH) {
-                                        return ConfiguredModel.builder()
-                                                .modelFile(p.models().withExistingParent(c.get().getRegistryName().getPath() + "_b_u_south",
-                                                        new ResourceLocation(MOD_ID, "custom/block/combi_steamer/" + c.get().getRegistryName().getPath() + "_b_u")))
-                                                .rotationY(180)
-                                                .build();
-                                    } else if (facing == Direction.EAST) {
-                                        return ConfiguredModel.builder()
-                                                .modelFile(p.models().withExistingParent(c.get().getRegistryName().getPath() + "_b_u_east",
-                                                        new ResourceLocation(MOD_ID, "custom/block/combi_steamer/" + c.get().getRegistryName().getPath() + "_b_u")))
-                                                .rotationY(90)
-                                                .build();
-                                    } else {
-                                        return ConfiguredModel.builder()
-                                                .modelFile(p.models().withExistingParent(c.get().getRegistryName().getPath() + "_b_u_west",
-                                                        new ResourceLocation(MOD_ID, "custom/block/combi_steamer/" + c.get().getRegistryName().getPath() + "_b_u")))
-                                                .rotationY(270)
-                                                .build();
-                                    }
-                                } else {
-                                    return ConfiguredModel.builder()
-                                            .modelFile(p.models().cubeAll(c.get().getRegistryName().getPath(),
-                                                    new ResourceLocation(MOD_ID, "block/" + c.get().getRegistryName().getPath())))
-                                            .build();
-                                }
-                            } else if (type == CombiSteamerBaseBlockType.CS_U) {
+                            int slot = state.getValue(CombiSteamerCasingBlock.SLOT);
+                            boolean isCompleted = state.getValue(CombiSteamerCasingBlock.ASSEMBLED);
+                             if (slot == 0) {
                                 if (isCompleted) {
                                     if (facing == Direction.NORTH) {
                                         return ConfiguredModel.builder()
@@ -168,7 +104,7 @@ public class BuilderTransformers {
                                                     new ResourceLocation(MOD_ID, "block/" + c.get().getRegistryName().getPath())))
                                             .build();
                                 }
-                            } else if (type == CombiSteamerBaseBlockType.CS_R_L) {
+                            } else if (slot == 1) {
                                 if (isCompleted) {
                                     if (facing == Direction.NORTH) {
                                         return ConfiguredModel.builder()
@@ -200,7 +136,7 @@ public class BuilderTransformers {
                                                     new ResourceLocation(MOD_ID, "block/" + c.get().getRegistryName().getPath())))
                                             .build();
                                 }
-                            } else if (type == CombiSteamerBaseBlockType.CS_R_U) {
+                            } else if (slot == 2) {
                                 if (isCompleted) {
                                     if (facing == Direction.NORTH) {
                                         return ConfiguredModel.builder()
@@ -232,7 +168,71 @@ public class BuilderTransformers {
                                                     new ResourceLocation(MOD_ID, "block/" + c.get().getRegistryName().getPath())))
                                             .build();
                                 }
-                            } else {
+                            } else if (slot == 3) {
+                                 if (isCompleted) {
+                                     if (facing == Direction.NORTH) {
+                                         return ConfiguredModel.builder()
+                                                 .modelFile(p.models().withExistingParent(c.get().getRegistryName().getPath() + "_b_l_north",
+                                                         new ResourceLocation(MOD_ID, "custom/block/combi_steamer/" + c.get().getRegistryName().getPath() + "_b_l")))
+                                                 .build();
+                                     } else if (facing == Direction.SOUTH) {
+                                         return ConfiguredModel.builder()
+                                                 .modelFile(p.models().withExistingParent(c.get().getRegistryName().getPath() + "_b_l_south",
+                                                         new ResourceLocation(MOD_ID, "custom/block/combi_steamer/" + c.get().getRegistryName().getPath() + "_b_l")))
+                                                 .rotationY(180)
+                                                 .build();
+                                     } else if (facing == Direction.EAST) {
+                                         return ConfiguredModel.builder()
+                                                 .modelFile(p.models().withExistingParent(c.get().getRegistryName().getPath() + "_b_l_east",
+                                                         new ResourceLocation(MOD_ID, "custom/block/combi_steamer/" + c.get().getRegistryName().getPath() + "_b_l")))
+                                                 .rotationY(90)
+                                                 .build();
+                                     } else {
+                                         return ConfiguredModel.builder()
+                                                 .modelFile(p.models().withExistingParent(c.get().getRegistryName().getPath() + "_b_l_west",
+                                                         new ResourceLocation(MOD_ID, "custom/block/combi_steamer/" + c.get().getRegistryName().getPath() + "_b_l")))
+                                                 .rotationY(270)
+                                                 .build();
+                                     }
+                                 } else {
+                                     return ConfiguredModel.builder()
+                                             .modelFile(p.models().cubeAll(c.get().getRegistryName().getPath(),
+                                                     new ResourceLocation(MOD_ID, "block/" + c.get().getRegistryName().getPath())))
+                                             .build();
+                                 }
+                             } else if (slot == 4) {
+                                 if (isCompleted) {
+                                     if (facing == Direction.NORTH) {
+                                         return ConfiguredModel.builder()
+                                                 .modelFile(p.models().withExistingParent(c.get().getRegistryName().getPath() + "_b_u_north",
+                                                         new ResourceLocation(MOD_ID, "custom/block/combi_steamer/" + c.get().getRegistryName().getPath() + "_b_u")))
+                                                 .build();
+                                     } else if (facing == Direction.SOUTH) {
+                                         return ConfiguredModel.builder()
+                                                 .modelFile(p.models().withExistingParent(c.get().getRegistryName().getPath() + "_b_u_south",
+                                                         new ResourceLocation(MOD_ID, "custom/block/combi_steamer/" + c.get().getRegistryName().getPath() + "_b_u")))
+                                                 .rotationY(180)
+                                                 .build();
+                                     } else if (facing == Direction.EAST) {
+                                         return ConfiguredModel.builder()
+                                                 .modelFile(p.models().withExistingParent(c.get().getRegistryName().getPath() + "_b_u_east",
+                                                         new ResourceLocation(MOD_ID, "custom/block/combi_steamer/" + c.get().getRegistryName().getPath() + "_b_u")))
+                                                 .rotationY(90)
+                                                 .build();
+                                     } else {
+                                         return ConfiguredModel.builder()
+                                                 .modelFile(p.models().withExistingParent(c.get().getRegistryName().getPath() + "_b_u_west",
+                                                         new ResourceLocation(MOD_ID, "custom/block/combi_steamer/" + c.get().getRegistryName().getPath() + "_b_u")))
+                                                 .rotationY(270)
+                                                 .build();
+                                     }
+                                 } else {
+                                     return ConfiguredModel.builder()
+                                             .modelFile(p.models().cubeAll(c.get().getRegistryName().getPath(),
+                                                     new ResourceLocation(MOD_ID, "block/" + c.get().getRegistryName().getPath())))
+                                             .build();
+                                 }
+                             } else {
                                 return ConfiguredModel.builder()
                                         .modelFile(p.models().cubeAll(c.get().getRegistryName().getPath(),
                                                 new ResourceLocation(MOD_ID, "block/" + c.get().getRegistryName().getPath())))

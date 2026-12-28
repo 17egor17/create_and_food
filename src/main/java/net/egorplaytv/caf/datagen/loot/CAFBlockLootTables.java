@@ -96,7 +96,7 @@ public class CAFBlockLootTables extends BlockLoot {
         this.dropSelf(WARPED_TERRACE.get());
         this.dropSelf(WARPED_TERRACE_STAIRS.get());
         this.dropSelf(FRAMED_CALCITE.get());
-        this.dropSelf(STEEL_LAMP_BLOCK.get());
+        this.dropSelf(RUBY_LAMP_IN_STEEL_CASING.get());
         this.add(RUBY_ORE.get(),
                 (block) -> createOreDrop(RUBY_ORE.get(), CAFItems.RAW_RUBY.get()));
         this.add(DEEPSLATE_RUBY_ORE.get(),
@@ -129,9 +129,6 @@ public class CAFBlockLootTables extends BlockLoot {
         this.dropOther(RED_SAND_FARMLAND.get(), Blocks.RED_SAND);
         this.dropOther(FLOODED_FARMLAND.get(), FARMLAND_SUMP_DIRT.get());
         this.dropOther(FLOODED_RICH_SOIL_FARMLAND.get(), FARMLAND_SUMP_RICH_SOIL.get());
-        this.dropSelf(NIXIE_VASE.get());
-        this.dropSelf(NIXIE_VASE_PERLIN_PINK.get());
-        this.dropSelf(NIXIE_VASE_BLACK_GALAXY.get());
         this.dropSelf(ALMOND_SAPLING.get());
         LootItemCondition.Builder lootitemcondition$builder = LootItemBlockStatePropertyCondition
                 .hasBlockStateProperties(RYE_PLANT.get())

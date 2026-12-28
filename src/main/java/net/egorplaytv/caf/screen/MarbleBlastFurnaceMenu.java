@@ -24,11 +24,15 @@ public class MarbleBlastFurnaceMenu extends AbstractContainerMenu {
     private final ContainerData data;
     public final ItemStackHandler inventory;
 
+    public boolean isWhite;
+    public boolean isPink;
+
     public MarbleBlastFurnaceMenu(int pContainerId, Inventory inv, FriendlyByteBuf extraData) {
-        this(pContainerId, inv, getTileEntity(inv, extraData), new SimpleContainerData(4));
+        this(pContainerId, inv, getTileEntity(inv, extraData), new SimpleContainerData(4), false, false);
     }
 
-    public MarbleBlastFurnaceMenu(int pContainerId, Inventory inv, MarbleBlastFurnaceBlockEntity entity, ContainerData data) {
+    public MarbleBlastFurnaceMenu(int pContainerId, Inventory inv, MarbleBlastFurnaceBlockEntity entity
+            , ContainerData data, boolean isWhite, boolean isPink) {
         super(CAFMenuTypes.BLASTING_MENU.get(), pContainerId);
 //    // DON'T FORGET TO CHANGE THE NUMBER\/
 //        checkContainerSize(inv, 5);
@@ -36,6 +40,9 @@ public class MarbleBlastFurnaceMenu extends AbstractContainerMenu {
         inventory = entity.getItemHandler();
         level = inv.player.level;
         this.data = data;
+
+        this.isWhite = isWhite;
+        this.isPink = isPink;
 
         this.addSlot(new SlotItemHandler(this.inventory, 0, 26,86));
         this.addSlot(new SlotItemHandler(this.inventory, 1, 16,28));

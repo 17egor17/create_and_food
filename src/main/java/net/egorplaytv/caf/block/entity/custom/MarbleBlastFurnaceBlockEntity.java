@@ -4,7 +4,7 @@ import com.google.common.collect.Lists;
 import com.google.common.collect.Maps;
 import it.unimi.dsi.fastutil.objects.Object2IntMap;
 import it.unimi.dsi.fastutil.objects.Object2IntOpenHashMap;
-import net.egorplaytv.caf.block.custom.MarbleBlastFurnaceBlock;
+import net.egorplaytv.caf.block.custom.BlackMarbleBlastFurnaceBlock;
 import net.egorplaytv.caf.block.entity.CAFBlockEntities;
 import net.egorplaytv.caf.config.CAFConfigs;
 import net.egorplaytv.caf.entity.WrappedHandler;
@@ -56,7 +56,7 @@ import java.util.Map;
 import java.util.Optional;
 
 public class MarbleBlastFurnaceBlockEntity extends BlockEntity implements MenuProvider {
-    private final ItemStackHandler itemHandler = new ItemStackHandler(5){
+    private final ItemStackHandler itemHandler = new ItemStackHandler(5) {
         @Override
         protected void onContentsChanged(int slot) {
             setChanged();
@@ -65,7 +65,7 @@ public class MarbleBlastFurnaceBlockEntity extends BlockEntity implements MenuPr
         @Override
         public boolean isItemValid(int slot, @NotNull ItemStack stack) {
             return switch (slot) {
-                case 0 -> stack.is(CAFTags.Items.FUEL);
+                case 0 -> getFuel().keySet().stream().anyMatch(item -> stack.is(item));
                 case 1, 2, 3 -> true;
                 case 4 -> false;
                 default -> super.isItemValid(slot, stack);
@@ -94,16 +94,18 @@ public class MarbleBlastFurnaceBlockEntity extends BlockEntity implements MenuPr
                     Direction.NORTH, LazyOptional.of(() -> new WrappedHandler(itemHandler, (i) -> i == 0,
                             (index, stack) -> itemHandler.isItemValid(0, stack))));
 
-    protected final ContainerData data;
+    protected ContainerData data;
     public int progress_deg = 0;
     private int progress_tick = 0;
     private int progress = 0;
     private int i = 0;
     private CAFDegreeUnits deg = CAFDegreeUnits.EMPTY;
     private int time;
-    private boolean isCreativeDeg = false;
-    private final Object2IntOpenHashMap<ResourceLocation> recipesUsed;
+    public boolean isCreativeDeg = false;
+    private Object2IntOpenHashMap<ResourceLocation> recipesUsed;
     public static Map<Item, Integer> FUELS = Maps.newLinkedHashMap();
+    private boolean isWhite;
+    private boolean isPink;
 
     public static Map<Item, Integer> getFuel(){
         int i = 1000;
@@ -206,10 +208,16 @@ public class MarbleBlastFurnaceBlockEntity extends BlockEntity implements MenuPr
         }
     }
 
-
     public MarbleBlastFurnaceBlockEntity(BlockPos pPos, BlockState pBlockState) {
+        this(pPos, pBlockState, false, false);
+
+    }
+
+    public MarbleBlastFurnaceBlockEntity(BlockPos pPos, BlockState pBlockState, boolean isWhite, boolean isPink) {
         super(CAFBlockEntities.MARBLE_BLAST_FURNACE_ENTITY.get(), pPos, pBlockState);
         getFuel();
+        this.isWhite = isWhite;
+        this.isPink = isPink;
         this.recipesUsed = new Object2IntOpenHashMap<>();
         this.data = new ContainerData() {
             public int get(int index) {
@@ -264,7 +272,7 @@ public class MarbleBlastFurnaceBlockEntity extends BlockEntity implements MenuPr
             }
 
             if (directionWrappedHandlerMap.containsKey(side)) {
-                Direction localDir = this.getBlockState().getValue(MarbleBlastFurnaceBlock.FACING);
+                Direction localDir = this.getBlockState().getValue(BlackMarbleBlastFurnaceBlock.FACING);
 
                 if (side == Direction.DOWN || side == Direction.UP) {
                     return directionWrappedHandlerMap.get(side).cast();
@@ -393,13 +401,33 @@ public class MarbleBlastFurnaceBlockEntity extends BlockEntity implements MenuPr
             setChanged(pLevel, pPos, pState);
         }
 
-
         if (hasFuel(pBlockEntity)) {
             if (pBlockEntity.itemHandler.getStackInSlot(0).is(CAFTags.Items.CREATIVE_FUEL)) {
-                pBlockEntity.progress_deg = pBlockEntity.progress_deg + getFuel().get(pBlockEntity.itemHandler.getStackInSlot(0).getItem());
+                pBlockEntity.progress_deg = getFuel().get(pBlockEntity.itemHandler.getStackInSlot(0).getItem()) * 5;
+            } else if (pBlockEntity.itemHandler.getStackInSlot(0).is(CAFTags.Items.FUEL_WOOL)) {
+                int maxDeg = 600;
+                if (pBlockEntity.progress_deg < maxDeg) {
+                    pBlockEntity.progress_deg = Math.min(pBlockEntity.progress_deg + getFuel().get(pBlockEntity.itemHandler.getStackInSlot(0).getItem()), maxDeg);
+                    pBlockEntity.itemHandler.extractItem(0, 1, false);
+                }
+            } else if (pBlockEntity.itemHandler.getStackInSlot(0).is(CAFTags.Items.FUEL_WOOD)) {
+                int maxDeg = 700;
+                if (pBlockEntity.progress_deg < maxDeg) {
+                    pBlockEntity.progress_deg = Math.min(pBlockEntity.progress_deg + getFuel().get(pBlockEntity.itemHandler.getStackInSlot(0).getItem()), maxDeg);
+                    pBlockEntity.itemHandler.extractItem(0, 1, false);
+                }
+            } else if (pBlockEntity.itemHandler.getStackInSlot(0).is(CAFTags.Items.FUEL_COAL)) {
+                int maxDeg = 5000;
+                if (pBlockEntity.progress_deg < maxDeg) {
+                    pBlockEntity.progress_deg = Math.min(pBlockEntity.progress_deg + getFuel().get(pBlockEntity.itemHandler.getStackInSlot(0).getItem()), maxDeg);
+                    pBlockEntity.itemHandler.extractItem(0, 1, false);
+                }
             } else {
-                pBlockEntity.progress_deg = pBlockEntity.progress_deg + getFuel().get(pBlockEntity.itemHandler.getStackInSlot(0).getItem());
-                pBlockEntity.itemHandler.extractItem(0, 1, false);
+                int maxDeg = 3000;
+                if (pBlockEntity.progress_deg < maxDeg) {
+                    pBlockEntity.progress_deg = Math.min(pBlockEntity.progress_deg + getFuel().get(pBlockEntity.itemHandler.getStackInSlot(0).getItem()), maxDeg);
+                    pBlockEntity.itemHandler.extractItem(0, 1, false);
+                }
             }
         }
 
@@ -421,7 +449,7 @@ public class MarbleBlastFurnaceBlockEntity extends BlockEntity implements MenuPr
             }
         }
         if (hasTemperature(pBlockEntity)) {
-            pState = pState.setValue(MarbleBlastFurnaceBlock.LIT, Boolean.valueOf(hasTemperature(pBlockEntity)));
+            pState = pState.setValue(BlackMarbleBlastFurnaceBlock.LIT, Boolean.valueOf(hasTemperature(pBlockEntity)));
             pLevel.setBlock(pPos, pState, 3);
 
 
@@ -862,7 +890,7 @@ public class MarbleBlastFurnaceBlockEntity extends BlockEntity implements MenuPr
         }
 
         if (hasTemperatureZero(pBlockEntity)) {
-            pState = pState.setValue(MarbleBlastFurnaceBlock.LIT, Boolean.valueOf(hasTemperature(pBlockEntity)));
+            pState = pState.setValue(BlackMarbleBlastFurnaceBlock.LIT, Boolean.valueOf(hasTemperature(pBlockEntity)));
             pLevel.setBlock(pPos, pState, 3);
         }
     }
@@ -958,9 +986,16 @@ public class MarbleBlastFurnaceBlockEntity extends BlockEntity implements MenuPr
             entity.itemHandler.setStackInSlot(4, new ItemStack(match.get().getResultItem().getItem(),
                     entity.itemHandler.getStackInSlot(4).getCount() + match.get().getResultItem().getCount()));
 
-//            if (entity.itemHandler.getStackInSlot(4).getItem() instanceof MetalItem item) {
-//                item.setDeg(entity.itemHandler.getStackInSlot(4), match.get().getDeg().getDegreeInC() - 50);
-//            }
+            if (match.get().getResultDegree() == 0) {
+                if (entity.itemHandler.getStackInSlot(4).getItem() instanceof MetalItem item) {
+                    item.setDeg(entity.itemHandler.getStackInSlot(4), match.get().getDeg().getDegreeInC() - 50);
+                }
+            } else {
+                if (entity.itemHandler.getStackInSlot(4).getItem() instanceof MetalItem item) {
+                    item.setDeg(entity.itemHandler.getStackInSlot(4), match.get().getResultDegree());
+                }
+            }
+
             entity.resetProgress();
         }
     }
@@ -991,26 +1026,7 @@ public class MarbleBlastFurnaceBlockEntity extends BlockEntity implements MenuPr
         return pBlockEntity.progress_deg >= deg.getDegreeInC();
     }
     private static boolean hasFuel(MarbleBlastFurnaceBlockEntity pBlockEntity) {
-        if (getFuel().get(pBlockEntity.itemHandler.getStackInSlot(0).getItem()) != null) {
-            if (getFuel().get(pBlockEntity.itemHandler.getStackInSlot(0).getItem()).equals(1000) && pBlockEntity.progress_deg <= 4000) {
-                return true;
-            } else if (getFuel().get(pBlockEntity.itemHandler.getStackInSlot(0).getItem()).equals(100) && pBlockEntity.progress_deg <= 4900) {
-                return true;
-            } else if (getFuel().get(pBlockEntity.itemHandler.getStackInSlot(0).getItem()).equals(90) && pBlockEntity.progress_deg <= 4910) {
-                return true;
-            } else if (getFuel().get(pBlockEntity.itemHandler.getStackInSlot(0).getItem()).equals(75) && pBlockEntity.progress_deg <= 4925) {
-                return true;
-            } else if (getFuel().get(pBlockEntity.itemHandler.getStackInSlot(0).getItem()).equals(15) && pBlockEntity.progress_deg <= 4985) {
-                return true;
-            } else if (getFuel().get(pBlockEntity.itemHandler.getStackInSlot(0).getItem()).equals(10) && pBlockEntity.progress_deg <= 4990) {
-                return true;
-            } else if (getFuel().get(pBlockEntity.itemHandler.getStackInSlot(0).getItem()).equals(5) && pBlockEntity.progress_deg <= 4995) {
-                return true;
-            } else
-                return getFuel().get(pBlockEntity.itemHandler.getStackInSlot(0).getItem()) != null && pBlockEntity.progress_deg <= 4000;
-        } else {
-            return false;
-        }
+        return getFuel().get(pBlockEntity.itemHandler.getStackInSlot(0).getItem()) != null;
     }
     private static boolean canInsertItemIntoOutputSlot(SimpleContainer inventory, ItemStack resultItem) {
         return inventory.getItem(4).getItem() == resultItem.getItem() || inventory.getItem(4).isEmpty();
@@ -1022,6 +1038,6 @@ public class MarbleBlastFurnaceBlockEntity extends BlockEntity implements MenuPr
     @Nullable
     @Override
     public AbstractContainerMenu createMenu(int pContainerId, Inventory pInventory, Player pPlayer) {
-        return new MarbleBlastFurnaceMenu(pContainerId, pInventory, this, this.data);
+        return new MarbleBlastFurnaceMenu(pContainerId, pInventory, this, this.data, this.isWhite, this.isPink);
     }
 }

@@ -326,7 +326,7 @@ public class CAFItemModelProvider extends ItemModelProvider {
         terraceItemModel(WARPED_TERRACE.get(), "terrace_block");
         terraceItemModel(WARPED_TERRACE_STAIRS.get(), WARPED_TERRACE.get(), "terrace_stairs_west");
         blockItem(FRAMED_CALCITE.get(), "wall");
-        blockItem(STEEL_LAMP_BLOCK.get(), "lamps", "steel_ruby_lamp_block_off");
+        blockItem(RUBY_LAMP_IN_STEEL_CASING.get(), "lamps", "steel_ruby_lamp_block_off");
         blockItem(RUBY_ORE.get(), "item");
         blockItem(DEEPSLATE_RUBY_ORE.get(), "item");
         blockItem(RAW_RUBY_BLOCK.get(), "item");
@@ -351,18 +351,6 @@ public class CAFItemModelProvider extends ItemModelProvider {
         blockItem(FLOODED_FARMLAND.get(), "farmlands");
         blockItem(FLOODED_RICH_SOIL_FARMLAND.get(), "farmlands");
         blockItem(FERTILIZED_SAND.get(), "farmlands");
-        customBlockItem(NIXIE_VASE.get(), "vases", "vase_nixie_fluid")
-                .texture("outside", "caf:block/vase/marble_vase_side")
-                .texture("inside", "caf:block/vase/marble_vase_inner")
-                .texture("particle", "caf:block/palettes/stone_types/natural/marble_0");
-        customBlockItem(NIXIE_VASE_PERLIN_PINK.get(), "vases", "vase_nixie_fluid")
-                .texture("outside", "caf:block/vase/marble_perlin_pink_vase_side")
-                .texture("inside", "caf:block/vase/marble_perlin_pink_vase_inner")
-                .texture("particle", "caf:block/palettes/stone_types/natural/marble_perlin_pink_0");
-        customBlockItem(NIXIE_VASE_BLACK_GALAXY.get(), "vases", "vase_nixie_fluid")
-                .texture("outside", "caf:block/vase/marble_black_galaxy_vase_side")
-                .texture("inside", "caf:block/vase/marble_black_galaxy_vase_inner")
-                .texture("particle", "caf:block/palettes/stone_types/natural/marble_black_galaxy_0");
         simpleItem(ALMOND_SAPLING.get().asItem(), "block", "", "");
         blockItem(UNBAKED_PACKED_MUD.get(), "item");
         blockItem(KITCHEN_TABLE.get(), "kitchen");

@@ -38,7 +38,7 @@ public class CAFItemTagsProvider extends TagsProvider<Item> {
         this.tag(ItemTags.SAPLINGS).add(CAFBlocks.ALMOND_SAPLING.get().asItem());
         this.tag(ItemTags.SIGNS).add(CAFBlocks.ALMOND_SIGN.get().asItem());
         this.tag(ItemTags.WOODEN_BUTTONS).add(CAFBlocks.ALMOND_BUTTON.get().asItem());
-        this.tag(ItemTags.WOODEN_DOORS).add(CAFBlocks.ALMOND_DOOR.get().asItem()).add(CAFBlocks.STEEL_DOOR.get().asItem());
+        this.tag(ItemTags.WOODEN_DOORS).add(CAFBlocks.ALMOND_DOOR.get().asItem());
         this.tag(ItemTags.WOODEN_FENCES).add(CAFBlocks.ALMOND_FENCE.get().asItem());
         this.tag(ItemTags.WOODEN_PRESSURE_PLATES).add(CAFBlocks.ALMOND_PRESSURE_PLATE.get().asItem());
         this.tag(ItemTags.WOODEN_SLABS).add(CAFBlocks.ALMOND_SLAB.get().asItem());
@@ -143,24 +143,38 @@ public class CAFItemTagsProvider extends TagsProvider<Item> {
                 .add(Items.ZOMBIFIED_PIGLIN_SPAWN_EGG);
         this.tag(CAFTags.Items.TURTLE_EGG).add(Items.TURTLE_EGG);
         this.tag(CAFTags.Items.EGGS).addTag(CAFTags.Items.EGG).addTag(CAFTags.Items.SPAWN_EGGS).addTag(CAFTags.Items.TURTLE_EGG);
-        this.tag(CAFTags.Items.FUEL)
+        this.tag(CAFTags.Items.FUEL_WOOD)
                 .addTag(ItemTags.WOODEN_DOORS).addTag(ItemTags.WOODEN_BUTTONS)
                 .addTag(ItemTags.WOODEN_FENCES).addTag(ItemTags.WOODEN_SLABS)
                 .addTag(ItemTags.WOODEN_STAIRS).addTag(ItemTags.WOODEN_PRESSURE_PLATES)
                 .addTag(ItemTags.WOODEN_TRAPDOORS).addTag(ItemTags.LOGS_THAT_BURN)
-                .addTag(ItemTags.PLANKS).addTag(ItemTags.BANNERS)
-                .addTag(Tags.Items.FENCE_GATES).addTag(ItemTags.SIGNS)
-                .addTag(ItemTags.WOOL).addTag(ItemTags.COALS)
-                .addTag(ItemTags.BOATS).addTag(Tags.Items.CHESTS_WOODEN)
-                .addTag(CAFTags.Items.DUSTS_COAL).addTag(CAFTags.Items.CREATIVE_FUEL)
-                .add(Items.LADDER).add(Items.STICK)
-                .add(Items.BOWL).add(Items.BOW)
-                .add(Items.WOODEN_AXE).add(Items.WOODEN_HOE)
-                .add(Items.WOODEN_PICKAXE).add(Items.WOODEN_SHOVEL)
-                .add(Items.WOODEN_SWORD).add(Items.FISHING_ROD)
+                .addTag(ItemTags.PLANKS).addTag(Tags.Items.FENCE_GATES)
+                .addTag(ItemTags.SIGNS).addTag(ItemTags.BOATS)
+                .addTag(Tags.Items.CHESTS_WOODEN).add(Items.LADDER)
+                .add(Items.STICK).add(Items.BOWL)
+                .add(Items.BOW).add(Items.WOODEN_AXE)
+                .add(Items.WOODEN_HOE).add(Items.WOODEN_PICKAXE)
+                .add(Items.WOODEN_SHOVEL).add(Items.WOODEN_SWORD)
+                .add(Items.FISHING_ROD).addTag(ItemTags.SAPLINGS)
+                .add(Items.BAMBOO).add(Items.DEAD_BUSH)
+                .add(Items.SCAFFOLDING).addTag(Tags.Items.BOOKSHELVES)
+                .add(Items.DRIED_KELP_BLOCK).add(Items.CRAFTING_TABLE)
+                .add(Items.JUKEBOX).add(Items.LOOM)
+                .add(Items.COMPOSTER).addTag(Tags.Items.BARRELS_WOODEN)
+                .add(Items.CARTOGRAPHY_TABLE).add(Items.FLETCHING_TABLE)
+                .add(Items.SMITHING_TABLE).add(Items.LECTERN)
+                .add(Items.DAYLIGHT_DETECTOR).add(Items.NOTE_BLOCK);
+        this.tag(CAFTags.Items.FUEL_WOOL)
+                .addTag(ItemTags.BANNERS).addTag(ItemTags.WOOL)
+                .addTag(ItemTags.CARPETS);
+        this.tag(CAFTags.Items.FUEL_COAL)
+                .addTag(ItemTags.COALS).addTag(CAFTags.Items.DUSTS_COAL)
                 .add(Items.COAL_BLOCK).add(CAFItems.ALLOY_SOULS_NUGGET.get())
                 .add(CAFItems.ALLOY_SOULS.get()).add(CAFItems.ALLOY_SOULS_INGOT.get())
                 .add(CAFItems.ALLOY_SOULS_SHEET.get()).add(AllItems.BLAZE_CAKE.get());
+        this.tag(CAFTags.Items.FUEL)
+                .addTag(CAFTags.Items.FUEL_WOOD).addTag(CAFTags.Items.FUEL_WOOL)
+                .addTag(CAFTags.Items.FUEL_COAL).addTag(CAFTags.Items.CREATIVE_FUEL);
         this.tag(CAFTags.Items.GRAPES_RED_JUICE)
                 .add(CAFItems.BLUE_GRAPE.get()).add(CAFItems.PURPLE_GRAPE.get())
                 .add(CAFItems.RED_GRAPE.get());

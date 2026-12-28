@@ -1,163 +1,403 @@
 {
   "variants": {
-    "completed=false,facing=north,type=default": {
+    "assembled=false,facing=north,slot=0": {
       "model": "caf:block/combi_steamer_casing"
     },
-    "completed=true,facing=north,type=default": {
-      "model": "caf:block/combi_steamer_casing"
-    },
-    "completed=false,facing=south,type=default": {
-      "model": "caf:block/combi_steamer_casing"
-    },
-    "completed=true,facing=south,type=default": {
-      "model": "caf:block/combi_steamer_casing"
-    },
-    "completed=false,facing=west,type=default": {
-      "model": "caf:block/combi_steamer_casing"
-    },
-    "completed=true,facing=west,type=default": {
-      "model": "caf:block/combi_steamer_casing"
-    },
-    "completed=false,facing=east,type=default": {
-      "model": "caf:block/combi_steamer_casing"
-    },
-    "completed=true,facing=east,type=default": {
-      "model": "caf:block/combi_steamer_casing"
-    },
-    "completed=false,facing=north,type=cs_b_l": {
-      "model": "caf:block/combi_steamer_casing"
-    },
-    "completed=true,facing=north,type=cs_b_l": {
-      "model": "caf:block/combi_steamer_casing_b_l_north"
-    },
-    "completed=false,facing=south,type=cs_b_l": {
-      "model": "caf:block/combi_steamer_casing"
-    },
-    "completed=true,facing=south,type=cs_b_l": {
-      "model": "caf:block/combi_steamer_casing_b_l_south",
-      "y": 180
-    },
-    "completed=false,facing=west,type=cs_b_l": {
-      "model": "caf:block/combi_steamer_casing"
-    },
-    "completed=true,facing=west,type=cs_b_l": {
-      "model": "caf:block/combi_steamer_casing_b_l_west",
-      "y": 270
-    },
-    "completed=false,facing=east,type=cs_b_l": {
-      "model": "caf:block/combi_steamer_casing"
-    },
-    "completed=true,facing=east,type=cs_b_l": {
-      "model": "caf:block/combi_steamer_casing_b_l_east",
-      "y": 90
-    },
-    "completed=false,facing=north,type=cs_b_u": {
-      "model": "caf:block/combi_steamer_casing"
-    },
-    "completed=true,facing=north,type=cs_b_u": {
-      "model": "caf:block/combi_steamer_casing_b_u_north"
-    },
-    "completed=false,facing=south,type=cs_b_u": {
-      "model": "caf:block/combi_steamer_casing"
-    },
-    "completed=true,facing=south,type=cs_b_u": {
-      "model": "caf:block/combi_steamer_casing_b_u_south",
-      "y": 180
-    },
-    "completed=false,facing=west,type=cs_b_u": {
-      "model": "caf:block/combi_steamer_casing"
-    },
-    "completed=true,facing=west,type=cs_b_u": {
-      "model": "caf:block/combi_steamer_casing_b_u_west",
-      "y": 270
-    },
-    "completed=false,facing=east,type=cs_b_u": {
-      "model": "caf:block/combi_steamer_casing"
-    },
-    "completed=true,facing=east,type=cs_b_u": {
-      "model": "caf:block/combi_steamer_casing_b_u_east",
-      "y": 90
-    },
-    "completed=false,facing=north,type=cs_u": {
-      "model": "caf:block/combi_steamer_casing"
-    },
-    "completed=true,facing=north,type=cs_u": {
+    "assembled=true,facing=north,slot=0": {
       "model": "caf:block/combi_steamer_casing_u_north"
     },
-    "completed=false,facing=south,type=cs_u": {
+    "assembled=false,facing=south,slot=0": {
       "model": "caf:block/combi_steamer_casing"
     },
-    "completed=true,facing=south,type=cs_u": {
+    "assembled=true,facing=south,slot=0": {
       "model": "caf:block/combi_steamer_casing_u_south",
       "y": 180
     },
-    "completed=false,facing=west,type=cs_u": {
+    "assembled=false,facing=west,slot=0": {
       "model": "caf:block/combi_steamer_casing"
     },
-    "completed=true,facing=west,type=cs_u": {
+    "assembled=true,facing=west,slot=0": {
       "model": "caf:block/combi_steamer_casing_u_west",
       "y": 270
     },
-    "completed=false,facing=east,type=cs_u": {
+    "assembled=false,facing=east,slot=0": {
       "model": "caf:block/combi_steamer_casing"
     },
-    "completed=true,facing=east,type=cs_u": {
+    "assembled=true,facing=east,slot=0": {
       "model": "caf:block/combi_steamer_casing_u_east",
       "y": 90
     },
-    "completed=false,facing=north,type=cs_r_l": {
+    "assembled=false,facing=north,slot=1": {
       "model": "caf:block/combi_steamer_casing"
     },
-    "completed=true,facing=north,type=cs_r_l": {
+    "assembled=true,facing=north,slot=1": {
       "model": "caf:block/combi_steamer_casing_r_l_north"
     },
-    "completed=false,facing=south,type=cs_r_l": {
+    "assembled=false,facing=south,slot=1": {
       "model": "caf:block/combi_steamer_casing"
     },
-    "completed=true,facing=south,type=cs_r_l": {
+    "assembled=true,facing=south,slot=1": {
       "model": "caf:block/combi_steamer_casing_r_l_south",
       "y": 180
     },
-    "completed=false,facing=west,type=cs_r_l": {
+    "assembled=false,facing=west,slot=1": {
       "model": "caf:block/combi_steamer_casing"
     },
-    "completed=true,facing=west,type=cs_r_l": {
+    "assembled=true,facing=west,slot=1": {
       "model": "caf:block/combi_steamer_casing_r_l_west",
       "y": 270
     },
-    "completed=false,facing=east,type=cs_r_l": {
+    "assembled=false,facing=east,slot=1": {
       "model": "caf:block/combi_steamer_casing"
     },
-    "completed=true,facing=east,type=cs_r_l": {
+    "assembled=true,facing=east,slot=1": {
       "model": "caf:block/combi_steamer_casing_r_l_east",
       "y": 90
     },
-    "completed=false,facing=north,type=cs_r_u": {
+    "assembled=false,facing=north,slot=2": {
       "model": "caf:block/combi_steamer_casing"
     },
-    "completed=true,facing=north,type=cs_r_u": {
+    "assembled=true,facing=north,slot=2": {
       "model": "caf:block/combi_steamer_casing_r_u_north"
     },
-    "completed=false,facing=south,type=cs_r_u": {
+    "assembled=false,facing=south,slot=2": {
       "model": "caf:block/combi_steamer_casing"
     },
-    "completed=true,facing=south,type=cs_r_u": {
+    "assembled=true,facing=south,slot=2": {
       "model": "caf:block/combi_steamer_casing_r_u_south",
       "y": 180
     },
-    "completed=false,facing=west,type=cs_r_u": {
+    "assembled=false,facing=west,slot=2": {
       "model": "caf:block/combi_steamer_casing"
     },
-    "completed=true,facing=west,type=cs_r_u": {
+    "assembled=true,facing=west,slot=2": {
       "model": "caf:block/combi_steamer_casing_r_u_west",
       "y": 270
     },
-    "completed=false,facing=east,type=cs_r_u": {
+    "assembled=false,facing=east,slot=2": {
       "model": "caf:block/combi_steamer_casing"
     },
-    "completed=true,facing=east,type=cs_r_u": {
+    "assembled=true,facing=east,slot=2": {
       "model": "caf:block/combi_steamer_casing_r_u_east",
       "y": 90
+    },
+    "assembled=false,facing=north,slot=3": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=north,slot=3": {
+      "model": "caf:block/combi_steamer_casing_b_l_north"
+    },
+    "assembled=false,facing=south,slot=3": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=south,slot=3": {
+      "model": "caf:block/combi_steamer_casing_b_l_south",
+      "y": 180
+    },
+    "assembled=false,facing=west,slot=3": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=west,slot=3": {
+      "model": "caf:block/combi_steamer_casing_b_l_west",
+      "y": 270
+    },
+    "assembled=false,facing=east,slot=3": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=east,slot=3": {
+      "model": "caf:block/combi_steamer_casing_b_l_east",
+      "y": 90
+    },
+    "assembled=false,facing=north,slot=4": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=north,slot=4": {
+      "model": "caf:block/combi_steamer_casing_b_u_north"
+    },
+    "assembled=false,facing=south,slot=4": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=south,slot=4": {
+      "model": "caf:block/combi_steamer_casing_b_u_south",
+      "y": 180
+    },
+    "assembled=false,facing=west,slot=4": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=west,slot=4": {
+      "model": "caf:block/combi_steamer_casing_b_u_west",
+      "y": 270
+    },
+    "assembled=false,facing=east,slot=4": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=east,slot=4": {
+      "model": "caf:block/combi_steamer_casing_b_u_east",
+      "y": 90
+    },
+    "assembled=false,facing=north,slot=5": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=north,slot=5": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=south,slot=5": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=south,slot=5": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=west,slot=5": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=west,slot=5": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=east,slot=5": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=east,slot=5": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=north,slot=6": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=north,slot=6": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=south,slot=6": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=south,slot=6": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=west,slot=6": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=west,slot=6": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=east,slot=6": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=east,slot=6": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=north,slot=7": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=north,slot=7": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=south,slot=7": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=south,slot=7": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=west,slot=7": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=west,slot=7": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=east,slot=7": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=east,slot=7": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=north,slot=8": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=north,slot=8": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=south,slot=8": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=south,slot=8": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=west,slot=8": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=west,slot=8": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=east,slot=8": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=east,slot=8": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=north,slot=9": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=north,slot=9": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=south,slot=9": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=south,slot=9": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=west,slot=9": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=west,slot=9": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=east,slot=9": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=east,slot=9": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=north,slot=10": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=north,slot=10": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=south,slot=10": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=south,slot=10": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=west,slot=10": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=west,slot=10": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=east,slot=10": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=east,slot=10": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=north,slot=11": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=north,slot=11": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=south,slot=11": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=south,slot=11": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=west,slot=11": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=west,slot=11": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=east,slot=11": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=east,slot=11": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=north,slot=12": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=north,slot=12": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=south,slot=12": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=south,slot=12": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=west,slot=12": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=west,slot=12": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=east,slot=12": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=east,slot=12": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=north,slot=13": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=north,slot=13": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=south,slot=13": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=south,slot=13": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=west,slot=13": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=west,slot=13": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=east,slot=13": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=east,slot=13": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=north,slot=14": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=north,slot=14": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=south,slot=14": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=south,slot=14": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=west,slot=14": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=west,slot=14": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=east,slot=14": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=east,slot=14": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=north,slot=15": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=north,slot=15": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=south,slot=15": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=south,slot=15": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=west,slot=15": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=west,slot=15": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=false,facing=east,slot=15": {
+      "model": "caf:block/combi_steamer_casing"
+    },
+    "assembled=true,facing=east,slot=15": {
+      "model": "caf:block/combi_steamer_casing"
     }
   }
 }

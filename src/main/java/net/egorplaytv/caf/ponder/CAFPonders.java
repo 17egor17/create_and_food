@@ -1,8 +1,6 @@
 package net.egorplaytv.caf.ponder;
 
-import com.simibubi.create.foundation.ponder.PonderRegistrationHelper;
-import com.simibubi.create.foundation.ponder.PonderRegistry;
-import com.simibubi.create.foundation.ponder.PonderTag;
+import com.simibubi.create.foundation.ponder.*;
 import com.simibubi.create.infrastructure.ponder.AllPonderTags;
 import net.egorplaytv.caf.CreateAndFood;
 import net.egorplaytv.caf.ponder.scene.*;
@@ -91,7 +89,7 @@ public class CAFPonders {
     }
 
     static {
-        CREATE_AND_FOOD = create("caf").item((ItemLike) GOLDEN_WALL.get())
+        CREATE_AND_FOOD = create("caf").item(GOLDEN_WALL.get())
                 .defaultLang("Create And Food", "Components in Create And Food").addToIndex();
 
     }

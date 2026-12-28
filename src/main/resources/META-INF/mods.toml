@@ -32,14 +32,14 @@ Baking that inspires players'''
 [[dependencies.caf]]
     modId="dynamictrees"
     mandatory=false
-    versionRange="[0,)"
+    versionRange="[1.0.4,)"
     ordering="AFTER"
     side="BOTH"
 
 [[dependencies.caf]]
     modId="create"
     mandatory=true
-    versionRange="[0,)"
+    versionRange="[0.5.1.i,)"
     ordering="NONE"
     side="BOTH"
 

@@ -463,16 +463,16 @@ public class CAFBlockStateProvider extends BlockStateProvider {
         terraceBlock(WARPED_TERRACE.get());
         terraceStairsBlock(WARPED_TERRACE_STAIRS.get(), WARPED_TERRACE.get());
         customBlock(FRAMED_CALCITE.get(), "block/wall");
-        getVariantBuilder(STEEL_LAMP_BLOCK.get()).forAllStates(state -> {
+        getVariantBuilder(RUBY_LAMP_IN_STEEL_CASING.get()).forAllStates(state -> {
             if (state.getValue(RedstoneLampBlock.LIT).equals(true)){
                 return ConfiguredModel.builder()
-                        .modelFile(models().withExistingParent(STEEL_LAMP_BLOCK.get().getRegistryName().getPath() + "_on",
-                                new ResourceLocation(MOD_ID, "block/lamps/" + STEEL_LAMP_BLOCK.get().getRegistryName().getPath() + "_on")))
+                        .modelFile(models().withExistingParent(RUBY_LAMP_IN_STEEL_CASING.get().getRegistryName().getPath() + "_on",
+                                new ResourceLocation(MOD_ID, "block/lamps/" + RUBY_LAMP_IN_STEEL_CASING.get().getRegistryName().getPath() + "_on")))
                         .build();
             } else {
                 return ConfiguredModel.builder()
-                        .modelFile(models().withExistingParent(STEEL_LAMP_BLOCK.get().getRegistryName().getPath() + "_off",
-                                new ResourceLocation(MOD_ID, "block/lamps/" + STEEL_LAMP_BLOCK.get().getRegistryName().getPath() + "_off")))
+                        .modelFile(models().withExistingParent(RUBY_LAMP_IN_STEEL_CASING.get().getRegistryName().getPath() + "_off",
+                                new ResourceLocation(MOD_ID, "block/lamps/" + RUBY_LAMP_IN_STEEL_CASING.get().getRegistryName().getPath() + "_off")))
                         .build();
             }
         });
@@ -499,15 +499,6 @@ public class CAFBlockStateProvider extends BlockStateProvider {
         farmlandBlock(RED_SAND_FARMLAND.get(), "block/farmlands");
         farmlandBlock(FLOODED_FARMLAND.get(), "block/farmlands");
         farmlandBlock(FLOODED_RICH_SOIL_FARMLAND.get(), "block/farmlands");
-        nixieVaseBlock(NIXIE_VASE.get(), "custom/vases", "vase_nixie_fluid",
-                "vase_nixie_fluid_open", "vase/marble_vase_side", "vase/marble_vase_inner",
-                "palettes/stone_types/natural/marble_0");
-        nixieVaseBlock(NIXIE_VASE_PERLIN_PINK.get(), "custom/vases", "vase_nixie_fluid",
-                "vase_nixie_fluid_open", "vase/marble_perlin_pink_vase_side", "vase/marble_perlin_pink_vase_inner",
-                "palettes/stone_types/natural/marble_perlin_pink_0");
-        nixieVaseBlock(NIXIE_VASE_BLACK_GALAXY.get(), "custom/vases", "vase_nixie_fluid",
-                "vase_nixie_fluid_open", "vase/marble_black_galaxy_vase_side", "vase/marble_black_galaxy_vase_inner",
-                "palettes/stone_types/natural/marble_black_galaxy_0");
         simpleBlock(ALMOND_SAPLING.get(), models().cross(ALMOND_SAPLING.get().getRegistryName().getPath(),
                 blockTexture(ALMOND_SAPLING.get())));
         cropPlantBlock((RyePlantBlock) RYE_PLANT.get(), "rye_stage", "rye_stage");
@@ -707,84 +698,6 @@ public class CAFBlockStateProvider extends BlockStateProvider {
                             .rotationY(270)
                             .build();
                 }
-            }
-        });
-    }
-
-    public void nixieVaseBlock(Block block, String pathModel, String closeModelName, String openModelName, String outside, String inside, String particle){
-        getVariantBuilder(block).forAllStates(state ->{
-            Direction direction = state.getValue(BlockStateProperties.HORIZONTAL_FACING);
-            boolean isOpen = state.getValue(VaseBlock.isOpen);
-            if (direction.equals(Direction.NORTH) && !isOpen){
-                return ConfiguredModel.builder()
-                        .modelFile(models().withExistingParent(block.getRegistryName().getPath() + "_close",
-                                new ResourceLocation(MOD_ID, pathModel + "/" + closeModelName))
-                                .texture("outside", "caf:block/" + outside)
-                                .texture("inside", "caf:block/" + inside)
-                                .texture("particle", "caf:block/" + particle))
-                        .build();
-            } else if (direction.equals(Direction.EAST) && !isOpen){
-                return ConfiguredModel.builder()
-                        .modelFile(models().withExistingParent(block.getRegistryName().getPath() + "_close",
-                                new ResourceLocation(MOD_ID, pathModel + "/" + closeModelName))
-                                .texture("outside", "caf:block/" + outside)
-                                .texture("inside", "caf:block/" + inside)
-                                .texture("particle", "caf:block/" + particle))
-                        .rotationY(90)
-                        .build();
-            } else if (direction.equals(Direction.SOUTH) && !isOpen){
-                return ConfiguredModel.builder()
-                        .modelFile(models().withExistingParent(block.getRegistryName().getPath() + "_close",
-                                new ResourceLocation(MOD_ID, pathModel + "/" + closeModelName))
-                                .texture("outside", "caf:block/" + outside)
-                                .texture("inside", "caf:block/" + inside)
-                                .texture("particle", "caf:block/" + particle))
-                        .rotationY(180)
-                        .build();
-            } else if (direction.equals(Direction.WEST) && !isOpen){
-                return ConfiguredModel.builder()
-                        .modelFile(models().withExistingParent(block.getRegistryName().getPath() + "_close",
-                                new ResourceLocation(MOD_ID, pathModel + "/" + closeModelName))
-                                .texture("outside", "caf:block/" + outside)
-                                .texture("inside", "caf:block/" + inside)
-                                .texture("particle", "caf:block/" + particle))
-                        .rotationY(270)
-                        .build();
-            } else if (direction.equals(Direction.NORTH) && isOpen){
-                return ConfiguredModel.builder()
-                        .modelFile(models().withExistingParent(block.getRegistryName().getPath() + "_open",
-                                new ResourceLocation(MOD_ID, pathModel + "/" + openModelName))
-                                .texture("outside", "caf:block/" + outside)
-                                .texture("inside", "caf:block/" + inside)
-                                .texture("particle", "caf:block/" + particle))
-                        .build();
-            } else if (direction.equals(Direction.EAST) && isOpen){
-                return ConfiguredModel.builder()
-                        .modelFile(models().withExistingParent(block.getRegistryName().getPath() + "_open",
-                                new ResourceLocation(MOD_ID, pathModel + "/" + openModelName))
-                                .texture("outside", "caf:block/" + outside)
-                                .texture("inside", "caf:block/" + inside)
-                                .texture("particle", "caf:block/" + particle))
-                        .rotationY(90)
-                        .build();
-            } else if (direction.equals(Direction.SOUTH) && isOpen){
-                return ConfiguredModel.builder()
-                        .modelFile(models().withExistingParent(block.getRegistryName().getPath() + "_open",
-                                new ResourceLocation(MOD_ID, pathModel + "/" + openModelName))
-                                .texture("outside", "caf:block/" + outside)
-                                .texture("inside", "caf:block/" + inside)
-                                .texture("particle", "caf:block/" + particle))
-                        .rotationY(180)
-                        .build();
-            } else {
-                return ConfiguredModel.builder()
-                        .modelFile(models().withExistingParent(block.getRegistryName().getPath() + "_open",
-                                new ResourceLocation(MOD_ID, pathModel + "/" + openModelName))
-                                .texture("outside", "caf:block/" + outside)
-                                .texture("inside", "caf:block/" + inside)
-                                .texture("particle", "caf:block/" + particle))
-                        .rotationY(270)
-                        .build();
             }
         });
     }
@@ -1251,8 +1164,8 @@ public class CAFBlockStateProvider extends BlockStateProvider {
 
     public void furnaceBlock(Block block, String pathModel){
         getVariantBuilder(block).forAllStates(state -> {
-            boolean lit = state.getValue(MarbleBlastFurnaceBlock.LIT);
-            Direction direction = state.getValue(MarbleBlastFurnaceBlock.FACING);
+            boolean lit = state.getValue(BlackMarbleBlastFurnaceBlock.LIT);
+            Direction direction = state.getValue(BlackMarbleBlastFurnaceBlock.FACING);
 
             if (lit == true && direction == Direction.NORTH){
                 return ConfiguredModel.builder()

@@ -56,7 +56,7 @@ public class CAFSounds {
             CAFSounds.BAKED_CLAY_BREAK, CAFSounds.BAKED_CLAY_STEP, CAFSounds.BAKED_CLAY_PLACE,
             CAFSounds.BAKED_CLAY_HIT, CAFSounds.BAKED_CLAY_STEP);
 
-    public static final ForgeSoundType STEEL_RUBY_LAMP = new ForgeSoundType(1f,1f,
+    public static final ForgeSoundType RUBY_LAMP_IN_STEEL_CASING = new ForgeSoundType(1f,1f,
             CAFSounds.STEEL_RUBY_LAMP_BREAK, CAFSounds.STEEL_RUBY_LAMP_STEP, CAFSounds.STEEL_RUBY_LAMP_PLACE,
             CAFSounds.STEEL_RUBY_LAMP_HIT, CAFSounds.STEEL_RUBY_LAMP_STEP);
 
