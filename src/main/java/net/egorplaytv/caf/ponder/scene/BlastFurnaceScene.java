@@ -6,7 +6,7 @@ import com.simibubi.create.foundation.ponder.SceneBuildingUtil;
 import com.simibubi.create.foundation.ponder.element.InputWindowElement;
 import com.simibubi.create.foundation.utility.Pointing;
 import net.egorplaytv.caf.block.CAFBlocks;
-import net.egorplaytv.caf.block.custom.MarbleBlastFurnaceBlock;
+import net.egorplaytv.caf.block.custom.BlackMarbleBlastFurnaceBlock;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.world.item.ItemStack;
@@ -32,7 +32,7 @@ public class BlastFurnaceScene {
                 .attachKeyFrame().placeNearTarget().pointAt(util.vector.topOf(furnacePos));
         scene.idle(70);
         scene.overlay.showControls((new InputWindowElement(util.vector.topOf(furnacePos), Pointing.DOWN)).rightClick().withItem(blaze_cake), 57);
-        scene.world.setBlocks(util.select.position(2, 1, 2), (BlockState) ((BlockState) furnace.defaultBlockState().setValue(MarbleBlastFurnaceBlock.LIT, true)), false);
+        scene.world.setBlocks(util.select.position(2, 1, 2), (BlockState) ((BlockState) furnace.defaultBlockState().setValue(BlackMarbleBlastFurnaceBlock.LIT, true)), false);
         scene.idle(20);
         scene.overlay.showText(60).text("By putting fuel in the fuel cell you will raise the heat level to a certain level. For example, blaze cake will raise the heat level by 1000°C")
                 .attachKeyFrame().placeNearTarget().pointAt(util.vector.topOf(furnacePos));
@@ -49,7 +49,7 @@ public class BlastFurnaceScene {
         scene.overlay.showText(60).text("The main thing is to remember that the smelting furnace will cool down over time")
                 .attachKeyFrame().placeNearTarget().pointAt(util.vector.topOf(furnacePos));
         scene.overlay.showControls((new InputWindowElement(util.vector.topOf(furnacePos), Pointing.DOWN)).withItem(air), 57);
-        scene.world.setBlocks(util.select.position(2, 1, 2), (BlockState) ((BlockState) furnace.defaultBlockState().setValue(MarbleBlastFurnaceBlock.LIT, false)), false);
+        scene.world.setBlocks(util.select.position(2, 1, 2), (BlockState) ((BlockState) furnace.defaultBlockState().setValue(BlackMarbleBlastFurnaceBlock.LIT, false)), false);
         scene.idle(60);
     }
 }

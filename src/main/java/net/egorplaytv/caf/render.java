@@ -22,9 +22,6 @@ public class render {
         ItemBlockRenderTypes.setRenderLayer(CAFBlocks.RICE_CROP_PANICLES.get(), RenderType.cutoutMipped());
         ItemBlockRenderTypes.setRenderLayer(CAFBlocks.ALMOND_SAPLING.get(), RenderType.cutout());
         ItemBlockRenderTypes.setRenderLayer(CAFBlocks.ALMOND_LEAVES.get(), RenderType.cutoutMipped());
-        ItemBlockRenderTypes.setRenderLayer(CAFBlocks.NIXIE_VASE.get(), RenderType.cutout());
-        ItemBlockRenderTypes.setRenderLayer(CAFBlocks.NIXIE_VASE_PERLIN_PINK.get(), RenderType.cutout());
-        ItemBlockRenderTypes.setRenderLayer(CAFBlocks.NIXIE_VASE_BLACK_GALAXY.get(), RenderType.cutout());
         ItemBlockRenderTypes.setRenderLayer(CAFBlocks.BLUEBERRY_BUSH.get(), RenderType.cutout());
         ItemBlockRenderTypes.setRenderLayer(CAFBlocks.WILD_BLUEBERRY_BUSH.get(), RenderType.cutout());
         ItemBlockRenderTypes.setRenderLayer(CAFBlocks.CRANBERRY_BUSH.get(), RenderType.cutout());
@@ -79,7 +76,7 @@ public class render {
         ItemBlockRenderTypes.setRenderLayer(CAFBlocks.GLOWING_BRASS_WAXED_WEATHERED_COPPER_LANTERN.get(), RenderType.cutout());
         ItemBlockRenderTypes.setRenderLayer(CAFBlocks.GLOWING_BRASS_WAXED_OXIDIZED_COPPER_LANTERN.get(), RenderType.cutout());
         ItemBlockRenderTypes.setRenderLayer(CAFBlocks.STEEL_CHAIN.get(), RenderType.cutout());
-        ItemBlockRenderTypes.setRenderLayer(CAFBlocks.STEEL_LAMP_BLOCK.get(), RenderType.cutout());
+        ItemBlockRenderTypes.setRenderLayer(CAFBlocks.RUBY_LAMP_IN_STEEL_CASING.get(), RenderType.cutout());
         ItemBlockRenderTypes.setRenderLayer(CAFBlocks.FURNITURE_CUTTER.get(), RenderType.cutout());
         ItemBlockRenderTypes.setRenderLayer(CAFBlocks.OAK_CUTTING_BOARD.get(), RenderType.cutout());
         ItemBlockRenderTypes.setRenderLayer(CAFBlocks.SPRUCE_CUTTING_BOARD.get(), RenderType.cutout());
@@ -134,7 +131,6 @@ public class render {
         WoodType.register(CAFWoodTypes.ALMOND);
 
         BlockEntityRenderers.register(CAFBlockEntities.SCALES_BLOCK_ENTITY.get(), ScalesBlockRenderer::new);
-        BlockEntityRenderers.register(CAFBlockEntities.VASE_BLOCK_ENTITY.get(), VaseBlockRenderer::new);
 
         BlockEntityRenderers.register(CAFBlockEntities.SIGN_BLOCK_ENTITIES.get(), SignRenderer::new);
 

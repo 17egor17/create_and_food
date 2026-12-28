@@ -150,6 +150,9 @@ public class CAFTags {
         public static final TagKey<Item> EGG = modTag("eggs/egg");
         public static final TagKey<Item> EGGS = modTag("eggs");
         public static final TagKey<Item> FUEL = modTag("fuel");
+        public static final TagKey<Item> FUEL_WOOD = modTag("fuel/wood");
+        public static final TagKey<Item> FUEL_WOOL = modTag("fuel/wool");
+        public static final TagKey<Item> FUEL_COAL = modTag("fuel/coal");
         public static final TagKey<Item> GRAPES = modTag("grapes");
         public static final TagKey<Item> GRAPES_RED_JUICE = modTag("grapes/red_juice");
         public static final TagKey<Item> GRAPES_WHITE_JUICE = modTag("grapes/white_juice");

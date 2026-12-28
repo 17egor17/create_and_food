@@ -4,6 +4,7 @@ import net.egorplaytv.caf.data.KeyData;
 import net.egorplaytv.caf.event.KeyRegistry;
 import net.egorplaytv.caf.item.custom.interfaces.ITickableItem;
 import net.egorplaytv.caf.util.CAFTags;
+import net.egorplaytv.caf.util.KeyMaterials;
 import net.egorplaytv.caf.util.TextUtils;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
@@ -23,11 +24,12 @@ import org.jetbrains.annotations.Nullable;
 
 import java.util.List;
 
-public class KeyItem extends Item implements ITickableItem {
+public class KeyItem extends MetalItem {
+    private final KeyMaterials material;
 
-
-    public KeyItem(Properties pProperties) {
-        super(pProperties);
+    public KeyItem(KeyMaterials material, Properties pProperties) {
+        super(Type.KEY, material.getMetal(), pProperties);
+        this.material = material;
     }
 
     @Override
@@ -41,10 +43,24 @@ public class KeyItem extends Item implements ITickableItem {
             pTooltip.add(TextUtils.getToolTipTranslation("key.unbound"));
         }
 
-        if (pStack.getTag() != null && pStack.getTag().contains("keyName") && !pStack.getTag().getString("keyName").isEmpty()){
-            pTooltip.add(TextUtils.getToolTipTranslation("key.named", new TextComponent(pStack.getTag().getString("keyName"))
-                    .withStyle(ChatFormatting.GOLD)));
-        }
+        pTooltip.add(TextUtils.getToolTipTranslation("material", material.getMaterial()));
+
+
+//        if (pStack.getTag() != null && pStack.getTag().contains("keyName") && !pStack.getTag().getString("keyName").isEmpty()){
+//            pTooltip.add(TextUtils.getToolTipTranslation("key.named", new TextComponent(pStack.getTag().getString("keyName"))
+//                    .withStyle(ChatFormatting.GOLD)));
+//        }
+
+        super.appendHoverText(pStack, pLevel, pTooltip, pIsAdvanced);
+    }
+
+    @Override
+    public Component getName(ItemStack pStack) {
+        if (pStack.getTag() != null && pStack.getTag().contains("keyName") && !pStack.getTag().getString("keyName").isEmpty()) {
+            return TextUtils.getModItemTranslation("key.named", new TextComponent(pStack.getTag().getString("keyName"))
+                    .withStyle(ChatFormatting.GOLD));
+        } else
+            return TextUtils.getModItemTranslation("key");
     }
 
     @Override
@@ -120,5 +136,7 @@ public class KeyItem extends Item implements ITickableItem {
         if (id.isEmpty()) {
             KeyData.writeKeyId(stack, KeyRegistry.get(level).allocate());
         }
+
+        super.tickInInventory(stack, level);
     }
 }

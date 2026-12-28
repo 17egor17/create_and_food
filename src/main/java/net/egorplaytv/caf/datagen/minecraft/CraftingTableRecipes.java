@@ -498,14 +498,14 @@ public class CraftingTableRecipes {
                 .unlockedBy("has_gold_nugget", inventoryTrigger(ItemPredicate.Builder.item().of(Items.GOLD_NUGGET).build()))
                 .save(pConsumer, getCraftingTable(getRecipeId(CAFItems.STEEL_PICKAXE.get())));
 
-        ShapedRecipeBuilder.shaped(CAFBlocks.STEEL_LAMP_BLOCK.get())
+        ShapedRecipeBuilder.shaped(CAFBlocks.RUBY_LAMP_IN_STEEL_CASING.get())
                 .define('0', Items.REDSTONE).define('1', CAFItems.RUBY.get())
                 .define('2', CAFTags.Items.forgeTag("plates/steel"))
                 .pattern("212").pattern("101").pattern("212")
                 .unlockedBy("has_redstone", inventoryTrigger(ItemPredicate.Builder.item().of(Items.REDSTONE).build()))
                 .unlockedBy("has_ruby", inventoryTrigger(ItemPredicate.Builder.item().of(CAFItems.RUBY.get()).build()))
                 .unlockedBy("has_steel_sheet", inventoryTrigger(ItemPredicate.Builder.item().of(CAFTags.Items.forgeTag("plates/steel")).build()))
-                .save(pConsumer, getCraftingTable(getRecipeId(CAFBlocks.STEEL_LAMP_BLOCK.get())));
+                .save(pConsumer, getCraftingTable(getRecipeId(CAFBlocks.RUBY_LAMP_IN_STEEL_CASING.get())));
 
         ShapedRecipeBuilder.shaped(CAFBlocks.STEEL_SHAFT.get(), 18)
                 .define('0', CAFTags.Items.INGOTS_STEEL)

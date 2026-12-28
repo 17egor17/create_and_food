@@ -37,6 +37,7 @@ public class EnergyStorage implements IEnergyStorage, INBTSerializable<CompoundT
         CAFEnergyUnits energyReceived = new CAFEnergyUnits(Math.min(capacity - energy.getRawEnergy(), Math.min(this.maxReceive, maxReceive)), dimperage);
         if (!simulate)
             energy = new CAFEnergyUnits(energy.getRawEnergy() + energyReceived.getRawEnergy(), dimperage);
+        onContentsChanged();
         return energyReceived;
     }
 
@@ -48,12 +49,16 @@ public class EnergyStorage implements IEnergyStorage, INBTSerializable<CompoundT
         CAFEnergyUnits energyExtracted = new CAFEnergyUnits(Math.min(energy.getRawEnergy(), Math.min(this.maxExtract, maxExtract)), dimperage);
         if (!simulate)
             energy = new CAFEnergyUnits(energy.getRawEnergy() - energyExtracted.getRawEnergy(), dimperage);
+        onContentsChanged();
         return energyExtracted;
     }
 
     public void setEnergyStored(CAFEnergyUnits energy) {
+        onContentsChanged();
         this.energy = energy;
     }
+
+    protected void onContentsChanged() { }
 
     @Override
     public CAFEnergyUnits getEnergyStored() {
@@ -78,6 +83,13 @@ public class EnergyStorage implements IEnergyStorage, INBTSerializable<CompoundT
     @Override
     public float getMaxTransfer() {
         return maxReceive;
+    }
+
+    public CAFEnergyUnits consume(CAFEnergyUnits amount) {
+        CAFEnergyUnits consumed = new CAFEnergyUnits(Math.min(amount.getRawEnergy(), this.energy.getRawEnergy()));
+        setEnergyStored(new CAFEnergyUnits(energy.getRawEnergy() - consumed.getRawEnergy()));
+        onContentsChanged();
+        return consumed;
     }
 
     @Override

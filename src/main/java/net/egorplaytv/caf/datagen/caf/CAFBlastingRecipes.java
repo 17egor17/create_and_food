@@ -49,17 +49,14 @@ public class CAFBlastingRecipes {
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromRaw(AllItems.BRASS_INGOT.get())));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.COPPER_INGOT.get(), 400, 1083.4F, 0.7F)
-                .addResultFValueNBT(setResultNBT("deg", 1033.4F))
                 .addIngredient(CAFItems.RAW_COPPER.get())
                 .save(pConsumer, getCAFBlasting(getRecipeId(CAFItems.COPPER_INGOT.get())));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.COPPER_INGOT.get(), 400, 1083.4F, 0.1F)
-                .addResultFValueNBT(setResultNBT("deg", 1033.4F))
                 .addIngredient(AllItems.CRUSHED_COPPER.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCrushed(CAFItems.COPPER_INGOT.get())));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.COPPER_INGOT.get(), 400, 1083.4F, 0.1F)
-                .addResultFValueNBT(setResultNBT("deg", 1033.4F))
                 .addIngredient(CAFTags.Items.forgeTag("dusts/copper"))
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromDust(CAFItems.COPPER_INGOT.get())));
 
@@ -72,101 +69,82 @@ public class CAFBlastingRecipes {
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCoin(AllItems.COPPER_NUGGET.get(), CoinType.BROKEN)));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.GLOWING_BRASS_INGOT.get(), 2, 1200, 950F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 900F))
                 .addIngredient(AllItems.POLISHED_ROSE_QUARTZ.get())
                 .addIngredient(CAFTags.Items.forgeTag("ingots/brass"))
                 .addIngredient(Items.GLOWSTONE_DUST)
                 .save(pConsumer, getCAFBlasting(getRecipeId(CAFItems.GLOWING_BRASS_INGOT.get())));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.GOLD_INGOT.get(), 400, 1064.18F, 0.7F)
-                .addResultFValueNBT(setResultNBT("deg", 1014.18F))
                 .addIngredient(CAFItems.RAW_GOLD.get())
                 .save(pConsumer, getCAFBlasting(getRecipeId(CAFItems.GOLD_INGOT.get())));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.GOLD_INGOT.get(), 400, 1064.18F, 0.1F)
-                .addResultFValueNBT(setResultNBT("deg", 1014.18F))
                 .addIngredient(AllItems.CRUSHED_GOLD.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCrushed(CAFItems.GOLD_INGOT.get())));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.GOLD_INGOT.get(), 400, 1064.18F, 0.7F)
-                .addResultFValueNBT(setResultNBT("deg", 1014.18F))
                 .addIngredient(CAFTags.Items.forgeTag("dusts/gold"))
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromDust(CAFItems.GOLD_INGOT.get())));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.GOLD_INGOT.get(), 400, 1064.18F, 0.5F)
-                .addResultFValueNBT(setResultNBT("deg", 1014.18F))
                 .addIngredient(CAFItems.PIECE_OF_GOLD.get()).addIngredient(CAFItems.PIECE_OF_GOLD.get())
                 .addIngredient(CAFTags.Items.forgeTag("nuggets/gold"))
                 .save(pConsumer, getCAFBlasting(getRecipeId(CAFItems.GOLD_INGOT.get()) + "_from_piece"));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.GOLD_NUGGET.get(), 200, 1064.18F, 0.1F)
-                .addResultFValueNBT(setResultNBT("deg", 1014.18F))
                 .addIngredient(CAFItems.GOLDEN_COIN.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCoin(CAFItems.GOLD_NUGGET.get(), CoinType.DEFAULT)));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.GOLD_NUGGET.get(), 200, 1064.18F, 0.1F)
-                .addResultFValueNBT(setResultNBT("deg", 1014.18F))
                 .addIngredient(CAFItems.BROKEN_GOLDEN_COIN.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCoin(CAFItems.GOLD_NUGGET.get(), CoinType.BROKEN)));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.IRON_INGOT.get(), 400, 1538F, 0.7F)
-                .addResultFValueNBT(setResultNBT("deg", 1488F))
                 .addIngredient(CAFItems.RAW_IRON.get())
                 .save(pConsumer, getCAFBlasting(getRecipeId(CAFItems.IRON_INGOT.get())));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.IRON_INGOT.get(), 400, 1538F, 0.7F)
-                .addResultFValueNBT(setResultNBT("deg", 1488F))
                 .addIngredient(AllItems.CRUSHED_IRON.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCrushed(CAFItems.IRON_INGOT.get())));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.IRON_INGOT.get(), 400, 1538F, 0.7F)
-                .addResultFValueNBT(setResultNBT("deg", 1488F))
                 .addIngredient(CAFTags.Items.forgeTag("dusts/iron"))
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromDust(CAFItems.IRON_INGOT.get())));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.IRON_NUGGET.get(), 200, 1538F, 0.1F)
-                .addResultFValueNBT(setResultNBT("deg", 1488F))
                 .addIngredient(CAFItems.IRON_COIN.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCoin(CAFItems.IRON_NUGGET.get(), CoinType.DEFAULT)));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.IRON_NUGGET.get(), 200, 1538F, 0.1F)
-                .addResultFValueNBT(setResultNBT("deg", 1488F))
                 .addIngredient(CAFItems.BROKEN_IRON_COIN.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCoin(CAFItems.IRON_NUGGET.get(), CoinType.BROKEN)));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.NETHERITE_INGOT.get(), 400, 3133F, 0.7F)
-                .addResultFValueNBT(setResultNBT("deg", 3083F))
                 .addIngredient(CAFTags.Items.forgeTag("dusts/netherite"))
                 .save(pConsumer, getCAFBlasting(getRecipeId(CAFItems.NETHERITE_INGOT.get())));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.STEEL_INGOT.get(), 400, 1538F, 0.9F)
-                .addResultFValueNBT(setResultNBT("deg", 1488F))
                 .addIngredient(CAFTags.Items.forgeTag("dusts/coal")).addIngredient(CAFTags.Items.forgeTag("dusts/coal"))
                 .addIngredient(CAFTags.Items.forgeTag("ingots/iron"))
                 .save(pConsumer, getCAFBlasting(getRecipeId(CAFItems.STEEL_INGOT.get())));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.STEEL_INGOT.get(), 400, 1538F, 0.7F)
-                .addResultFValueNBT(setResultNBT("deg", 1488F))
                 .addIngredient(CAFTags.Items.forgeTag("dusts/steel"))
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromDust(CAFItems.STEEL_INGOT.get())));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.TANTALUM_INGOT.get(), 400, 3016F, 0.1F)
-                .addResultFValueNBT(setResultNBT("deg", 2966F))
                 .addIngredient(CAFItems.RAW_TANTALUM.get())
                 .save(pConsumer, getCAFBlasting(getRecipeId(CAFItems.TANTALUM_INGOT.get())));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.TANTALUM_INGOT.get(), 400, 3016F, 0.1F)
-                .addResultFValueNBT(setResultNBT("deg", 2966F))
                 .addIngredient(CAFItems.CRUSHED_RAW_TANTALUM.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCrushed(CAFItems.TANTALUM_INGOT.get())));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.TUNGSTEN_INGOT.get(), 400, 3421F, 0.1F)
-                .addResultFValueNBT(setResultNBT("deg", 3371F))
                 .addIngredient(CAFItems.RAW_TUNGSTEN.get())
                 .save(pConsumer, getCAFBlasting(getRecipeId(CAFItems.TUNGSTEN_INGOT.get())));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.TUNGSTEN_INGOT.get(), 400, 3421F, 0.1F)
-                .addResultFValueNBT(setResultNBT("deg", 3371F))
                 .addIngredient(CAFItems.CRUSHED_RAW_TUNGSTEN.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCrushed(CAFItems.TUNGSTEN_INGOT.get())));
 
@@ -193,107 +171,86 @@ public class CAFBlastingRecipes {
 
     private static void doubleBlasting(Consumer<FinishedRecipe> pConsumer) {
         BlastingRecipeBuilder.blastingRecipe(CAFItems.COPPER_INGOT.get(), 2, 800, 1083.4F, 1.4F)
-                .addResultFValueNBT(setResultNBT("deg", 1033.4F))
                 .addIngredient(CAFItems.RAW_COPPER.get()).addIngredient(CAFItems.RAW_COPPER.get())
                 .save(pConsumer, getCAFBlasting(getRecipeId(CAFItems.COPPER_INGOT.get()), RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.COPPER_INGOT.get(), 2, 800, 1083.4F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 1033.4F))
                 .addIngredient(AllItems.CRUSHED_COPPER.get()).addIngredient(AllItems.CRUSHED_COPPER.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCrushed(CAFItems.COPPER_INGOT.get()), RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.COPPER_INGOT.get(), 2, 800, 1083.4F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 1033.4F))
                 .addIngredient(CAFTags.Items.forgeTag("dusts/copper")).addIngredient(CAFTags.Items.forgeTag("dusts/copper"))
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromDust(CAFItems.COPPER_INGOT.get()), RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(AllItems.COPPER_NUGGET.get(), 2, 400, 1083.4F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 1033.4F))
                 .addIngredient(CAFItems.COPPER_COIN.get()).addIngredient(CAFItems.COPPER_COIN.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCoin(AllItems.COPPER_NUGGET.get(), CoinType.DEFAULT), RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(AllItems.COPPER_NUGGET.get(), 2, 400, 1083.4F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 1033.4F))
                 .addIngredient(CAFItems.BROKEN_COPPER_COIN.get()).addIngredient(CAFItems.BROKEN_COPPER_COIN.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCoin(AllItems.COPPER_NUGGET.get(), CoinType.BROKEN), RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.GOLD_INGOT.get(), 2, 800, 1064.18F, 1.4F)
-                .addResultFValueNBT(setResultNBT("deg", 1014.18F))
                 .addIngredient(CAFItems.RAW_GOLD.get()).addIngredient(CAFItems.RAW_GOLD.get())
                 .save(pConsumer, getCAFBlasting(getRecipeId(CAFItems.GOLD_INGOT.get()), RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.GOLD_INGOT.get(), 2, 800, 1064.18F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 1014.18F))
                 .addIngredient(AllItems.CRUSHED_GOLD.get()).addIngredient(AllItems.CRUSHED_GOLD.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCrushed(CAFItems.GOLD_INGOT.get()), RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.GOLD_INGOT.get(), 2, 800, 1064.18F, 1.4F)
-                .addResultFValueNBT(setResultNBT("deg", 1014.18F))
                 .addIngredient(CAFTags.Items.forgeTag("dusts/gold")).addIngredient(CAFTags.Items.forgeTag("dusts/gold"))
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromDust(CAFItems.GOLD_INGOT.get()), RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.GOLD_NUGGET.get(), 2, 400, 1064.18F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 1014.18F))
                 .addIngredient(CAFItems.GOLDEN_COIN.get()).addIngredient(CAFItems.GOLDEN_COIN.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCoin(CAFItems.GOLD_NUGGET.get(), CoinType.DEFAULT), RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.GOLD_NUGGET.get(), 2, 400, 1064.18F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 1014.18F))
                 .addIngredient(CAFItems.BROKEN_GOLDEN_COIN.get()).addIngredient(CAFItems.BROKEN_GOLDEN_COIN.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCoin(CAFItems.GOLD_NUGGET.get(), CoinType.BROKEN), RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.IRON_INGOT.get(), 2, 800, 1538F, 1.4F)
-                .addResultFValueNBT(setResultNBT("deg", 1488F))
                 .addIngredient(CAFItems.RAW_IRON.get()).addIngredient(CAFItems.RAW_IRON.get())
                 .save(pConsumer, getCAFBlasting(getRecipeId(CAFItems.IRON_INGOT.get()), RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.IRON_INGOT.get(), 2, 800, 1538F, 1.4F)
-                .addResultFValueNBT(setResultNBT("deg", 1488F))
                 .addIngredient(AllItems.CRUSHED_IRON.get()).addIngredient(AllItems.CRUSHED_IRON.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCrushed(CAFItems.IRON_INGOT.get()), RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.IRON_INGOT.get(), 2, 800, 1538F, 1.4F)
-                .addResultFValueNBT(setResultNBT("deg", 1488F))
                 .addIngredient(CAFTags.Items.forgeTag("dusts/iron")).addIngredient(CAFTags.Items.forgeTag("dusts/iron"))
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromDust(CAFItems.IRON_INGOT.get()), RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.IRON_NUGGET.get(), 2, 400, 1538F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 1488F))
                 .addIngredient(CAFItems.IRON_COIN.get()).addIngredient(CAFItems.IRON_COIN.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCoin(CAFItems.IRON_NUGGET.get(), CoinType.DEFAULT), RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.IRON_NUGGET.get(), 2, 400, 1538F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 1488F))
                 .addIngredient(CAFItems.BROKEN_IRON_COIN.get()).addIngredient(CAFItems.BROKEN_IRON_COIN.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCoin(CAFItems.IRON_NUGGET.get(), CoinType.BROKEN), RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.NETHERITE_INGOT.get(), 2, 800, 3133F, 1.4F)
-                .addResultFValueNBT(setResultNBT("deg", 3083F))
                 .addIngredient(CAFTags.Items.forgeTag("dusts/netherite")).addIngredient(CAFTags.Items.forgeTag("dusts/netherite"))
                 .save(pConsumer, getCAFBlasting(getRecipeId(CAFItems.NETHERITE_INGOT.get()), RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.STEEL_INGOT.get(), 2, 800, 1538F, 1.4F)
-                .addResultFValueNBT(setResultNBT("deg", 1488F))
                 .addIngredient(CAFTags.Items.forgeTag("dusts/steel")).addIngredient(CAFTags.Items.forgeTag("dusts/steel"))
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromDust(CAFItems.STEEL_INGOT.get()), RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.TANTALUM_INGOT.get(), 2, 800, 3016F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 2966F))
                 .addIngredient(CAFItems.RAW_TANTALUM.get()).addIngredient(CAFItems.RAW_TANTALUM.get())
                 .save(pConsumer, getCAFBlasting(getRecipeId(CAFItems.TANTALUM_INGOT.get()), RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.TANTALUM_INGOT.get(), 2, 800, 3016F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 2966F))
                 .addIngredient(CAFItems.CRUSHED_RAW_TANTALUM.get()).addIngredient(CAFItems.CRUSHED_RAW_TANTALUM.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCrushed(CAFItems.TANTALUM_INGOT.get()), RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.TUNGSTEN_INGOT.get(), 2, 800, 3421F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 3371F))
                 .addIngredient(CAFItems.RAW_TUNGSTEN.get()).addIngredient(CAFItems.RAW_TUNGSTEN.get())
                 .save(pConsumer, getCAFBlasting(getRecipeId(CAFItems.TUNGSTEN_INGOT.get()), RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.TUNGSTEN_INGOT.get(), 2, 800, 3421F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 3371F))
                 .addIngredient(CAFItems.CRUSHED_RAW_TUNGSTEN.get()).addIngredient(CAFItems.CRUSHED_RAW_TUNGSTEN.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCrushed(CAFItems.TUNGSTEN_INGOT.get()), RecipeType.DOUBLE));
 
@@ -308,127 +265,106 @@ public class CAFBlastingRecipes {
 
     private static void tripleBlasting(Consumer<FinishedRecipe> pConsumer) {
         BlastingRecipeBuilder.blastingRecipe(CAFItems.COPPER_INGOT.get(), 3, 1200, 1083.4F, 2.1F)
-                .addResultFValueNBT(setResultNBT("deg", 1033.4F))
                 .addIngredient(CAFItems.RAW_COPPER.get()).addIngredient(CAFItems.RAW_COPPER.get())
                 .addIngredient(CAFItems.RAW_COPPER.get())
                 .save(pConsumer, getCAFBlasting(getRecipeId(CAFItems.COPPER_INGOT.get()), RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.COPPER_INGOT.get(), 3, 1200, 1083.4F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 1033.4F))
                 .addIngredient(AllItems.CRUSHED_COPPER.get()).addIngredient(AllItems.CRUSHED_COPPER.get())
                 .addIngredient(AllItems.CRUSHED_COPPER.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCrushed(CAFItems.COPPER_INGOT.get()), RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.COPPER_INGOT.get(), 3, 1200, 1083.4F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 1033.4F))
                 .addIngredient(CAFTags.Items.forgeTag("dusts/copper")).addIngredient(CAFTags.Items.forgeTag("dusts/copper"))
                 .addIngredient(CAFTags.Items.forgeTag("dusts/copper"))
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromDust(CAFItems.COPPER_INGOT.get()), RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(AllItems.COPPER_NUGGET.get(), 3, 600, 1083.4F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 1033.4F))
                 .addIngredient(CAFItems.COPPER_COIN.get()).addIngredient(CAFItems.COPPER_COIN.get())
                 .addIngredient(CAFItems.COPPER_COIN.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCoin(AllItems.COPPER_NUGGET.get(), CoinType.DEFAULT), RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(AllItems.COPPER_NUGGET.get(), 3, 600, 1083.4F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 1033.4F))
                 .addIngredient(CAFItems.BROKEN_COPPER_COIN.get()).addIngredient(CAFItems.BROKEN_COPPER_COIN.get())
                 .addIngredient(CAFItems.BROKEN_COPPER_COIN.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCoin(AllItems.COPPER_NUGGET.get(), CoinType.BROKEN), RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.GOLD_INGOT.get(), 3, 1200, 1064.18F, 2.1F)
-                .addResultFValueNBT(setResultNBT("deg", 1014.18F))
                 .addIngredient(CAFItems.RAW_GOLD.get()).addIngredient(CAFItems.RAW_GOLD.get())
                 .addIngredient(CAFItems.RAW_GOLD.get())
                 .save(pConsumer, getCAFBlasting(getRecipeId(CAFItems.GOLD_INGOT.get()), RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.GOLD_INGOT.get(), 3, 1200, 1064.18F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 1014.18F))
                 .addIngredient(AllItems.CRUSHED_GOLD.get()).addIngredient(AllItems.CRUSHED_GOLD.get())
                 .addIngredient(AllItems.CRUSHED_GOLD.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCrushed(CAFItems.GOLD_INGOT.get()), RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.GOLD_INGOT.get(), 3, 1200, 1064.18F, 2.1F)
-                .addResultFValueNBT(setResultNBT("deg", 1014.18F))
                 .addIngredient(CAFTags.Items.forgeTag("dusts/gold")).addIngredient(CAFTags.Items.forgeTag("dusts/gold"))
                 .addIngredient(CAFTags.Items.forgeTag("dusts/gold"))
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromDust(CAFItems.GOLD_INGOT.get()), RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.GOLD_NUGGET.get(), 3, 600, 1064.18F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 1014.18F))
                 .addIngredient(CAFItems.GOLDEN_COIN.get()).addIngredient(CAFItems.GOLDEN_COIN.get())
                 .addIngredient(CAFItems.GOLDEN_COIN.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCoin(CAFItems.GOLD_NUGGET.get(), CoinType.DEFAULT), RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.GOLD_NUGGET.get(), 3, 600, 1064.18F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 1014.18F))
                 .addIngredient(CAFItems.BROKEN_GOLDEN_COIN.get()).addIngredient(CAFItems.BROKEN_GOLDEN_COIN.get())
                 .addIngredient(CAFItems.BROKEN_GOLDEN_COIN.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCoin(CAFItems.GOLD_NUGGET.get(), CoinType.BROKEN), RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.IRON_INGOT.get(), 3, 1200, 1538F, 2.1F)
-                .addResultFValueNBT(setResultNBT("deg", 1488F))
                 .addIngredient(CAFItems.RAW_IRON.get()).addIngredient(CAFItems.RAW_IRON.get())
                 .addIngredient(CAFItems.RAW_IRON.get())
                 .save(pConsumer, getCAFBlasting(getRecipeId(CAFItems.IRON_INGOT.get()), RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.IRON_INGOT.get(), 3, 1200, 1538F, 2.1F)
-                .addResultFValueNBT(setResultNBT("deg", 1488F))
                 .addIngredient(AllItems.CRUSHED_IRON.get()).addIngredient(AllItems.CRUSHED_IRON.get())
                 .addIngredient(AllItems.CRUSHED_IRON.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCrushed(CAFItems.IRON_INGOT.get()), RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.IRON_INGOT.get(), 3, 1200, 1538F, 2.1F)
-                .addResultFValueNBT(setResultNBT("deg", 1488F))
                 .addIngredient(CAFTags.Items.forgeTag("dusts/iron")).addIngredient(CAFTags.Items.forgeTag("dusts/iron"))
                 .addIngredient(CAFTags.Items.forgeTag("dusts/iron"))
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromDust(CAFItems.IRON_INGOT.get()), RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.IRON_NUGGET.get(), 3, 600, 1538F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 1488F))
                 .addIngredient(CAFItems.IRON_COIN.get()).addIngredient(CAFItems.IRON_COIN.get())
                 .addIngredient(CAFItems.IRON_COIN.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCoin(CAFItems.IRON_NUGGET.get(), CoinType.DEFAULT), RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.IRON_NUGGET.get(), 3, 600, 1538F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 1488F))
                 .addIngredient(CAFItems.BROKEN_IRON_COIN.get()).addIngredient(CAFItems.BROKEN_IRON_COIN.get())
                 .addIngredient(CAFItems.BROKEN_IRON_COIN.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCoin(CAFItems.IRON_NUGGET.get(), CoinType.BROKEN), RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.NETHERITE_INGOT.get(), 3, 1200, 3133F, 2.1F)
-                .addResultFValueNBT(setResultNBT("deg", 3083F))
                 .addIngredient(CAFTags.Items.forgeTag("dusts/netherite")).addIngredient(CAFTags.Items.forgeTag("dusts/netherite"))
                 .addIngredient(CAFTags.Items.forgeTag("dusts/netherite"))
                 .save(pConsumer, getCAFBlasting(getRecipeId(CAFItems.NETHERITE_INGOT.get()), RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.STEEL_INGOT.get(), 3, 1200, 1538F, 2.1F)
-                .addResultFValueNBT(setResultNBT("deg", 1488F))
                 .addIngredient(CAFTags.Items.forgeTag("dusts/steel")).addIngredient(CAFTags.Items.forgeTag("dusts/steel"))
                 .addIngredient(CAFTags.Items.forgeTag("dusts/steel"))
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromDust(CAFItems.STEEL_INGOT.get()), RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.TANTALUM_INGOT.get(), 3, 1200, 3016F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 2966F))
                 .addIngredient(CAFItems.RAW_TANTALUM.get()).addIngredient(CAFItems.RAW_TANTALUM.get())
                 .addIngredient(CAFItems.RAW_TANTALUM.get())
                 .save(pConsumer, getCAFBlasting(getRecipeId(CAFItems.TANTALUM_INGOT.get()), RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.TANTALUM_INGOT.get(), 3, 1200, 3016F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 2966F))
                 .addIngredient(CAFItems.CRUSHED_RAW_TANTALUM.get()).addIngredient(CAFItems.CRUSHED_RAW_TANTALUM.get())
                 .addIngredient(CAFItems.CRUSHED_RAW_TANTALUM.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCrushed(CAFItems.TANTALUM_INGOT.get()), RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.TUNGSTEN_INGOT.get(), 3, 1200, 3421F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 3371F))
                 .addIngredient(CAFItems.RAW_TUNGSTEN.get()).addIngredient(CAFItems.RAW_TUNGSTEN.get())
                 .addIngredient(CAFItems.RAW_TUNGSTEN.get())
                 .save(pConsumer, getCAFBlasting(getRecipeId(CAFItems.TUNGSTEN_INGOT.get()), RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.TUNGSTEN_INGOT.get(), 3, 1200, 3421F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 3371F))
                 .addIngredient(CAFItems.CRUSHED_RAW_TUNGSTEN.get()).addIngredient(CAFItems.CRUSHED_RAW_TUNGSTEN.get())
                 .addIngredient(CAFItems.CRUSHED_RAW_TUNGSTEN.get())
                 .save(pConsumer, getCAFBlasting(getRecipeIdFromCrushed(CAFItems.TUNGSTEN_INGOT.get()), RecipeType.TRIPLE));
@@ -446,70 +382,60 @@ public class CAFBlastingRecipes {
 
     private static void blastingCompat(Consumer<FinishedRecipe> pConsumer) {
         BlastingRecipeBuilder.blastingRecipe(CAFItems.ALUMINUM_INGOT.get(), 400, 660F, 0.1F)
-                .addResultFValueNBT(setResultNBT("deg", 610F))
                 .whenModLoaded("immersiveengineering")
                 .addIngredient(AllItems.CRUSHED_BAUXITE.get())
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDCompat(CAFItems.ALUMINUM_INGOT.get(), ModID.IE), ModID.IE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.ALUMINUM_INGOT.get(), 400, 660F, 0.1F)
-                .addResultFValueNBT(setResultNBT("deg", 610F))
                 .whenModLoaded("immersiveengineering")
                 .addIngredient(getDusts(Metals.ALUMINUM, ModID.IE))
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDFromDustCompat(CAFItems.ALUMINUM_INGOT.get(), ModID.IE), ModID.IE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.CONSTANTAN_INGOT.get(), 2, 800, 1455F, 0.9F)
-                .addResultFValueNBT(setResultNBT("deg", 1405F))
                 .whenModLoaded("immersiveengineering")
                 .addIngredient(CAFTags.Items.forgeTag("ingots/copper")).addIngredient(CAFTags.Items.forgeTag("ingots/nickel"))
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDCompat(CAFItems.CONSTANTAN_INGOT.get(), ModID.IE), ModID.IE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.ELECTRUM_INGOT.get(), 2, 800, 1064.18F, 0.9F)
-                .addResultFValueNBT(setResultNBT("deg", 1014.18F))
                 .whenModLoaded("immersiveengineering")
                 .addIngredient(CAFTags.Items.forgeTag("ingots/gold")).addIngredient(CAFTags.Items.forgeTag("ingots/silver"))
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDCompat(CAFItems.ELECTRUM_INGOT.get(), ModID.IE), ModID.IE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.LEAD_INGOT.get(), 400, 327F, 0.1F)
-                .addResultFValueNBT(setResultNBT("deg", 277F))
                 .whenModLoaded("immersiveengineering")
                 .addIngredient(AllItems.CRUSHED_LEAD.get())
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDCompat(CAFItems.LEAD_INGOT.get(), ModID.IE), ModID.IE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.NICKEL_INGOT.get(), 400, 1455F, 0.1F)
-                .addResultFValueNBT(setResultNBT("deg", 1405F))
                 .whenModLoaded("immersiveengineering")
                 .addIngredient(AllItems.CRUSHED_NICKEL.get())
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDCompat(CAFItems.NICKEL_INGOT.get(), ModID.IE), ModID.IE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.SILVER_INGOT.get(), 400, 961F, 0.1F)
-                .addResultFValueNBT(setResultNBT("deg", 911F))
                 .whenModLoaded("immersiveengineering")
                 .addIngredient(AllItems.CRUSHED_SILVER.get())
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDCompat(CAFItems.SILVER_INGOT.get(), ModID.IE), ModID.IE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.STEEL_INGOT.get(), 400, 1538F, 0.7F)
-                .addResultFValueNBT(setResultNBT("deg", 1488F))
                 .whenModLoaded("immersiveengineering")
                 .addIngredient(getDusts(Metals.STEEL, ModID.IE))
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDCompat(CAFItems.STEEL_INGOT.get(), ModID.IE), ModID.IE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.URANIUM_INGOT.get(), 400, 1132F, 0.1F)
-                .addResultFValueNBT(setResultNBT("deg", 1082F))
                 .whenModLoaded("immersiveengineering")
                 .addIngredient(AllItems.CRUSHED_URANIUM.get())
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDCompat(CAFItems.URANIUM_INGOT.get(), ModID.IE), ModID.IE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.BRONZE_INGOT.get(), 3, 1200, 1083.4F, 1.0F)
-                .addResultFValueNBT(setResultNBT("deg", 1032.4F))
                 .whenModLoaded("mekanism")
                 .addIngredient(CAFTags.Items.forgeTag("ingots/tin")).addIngredient(CAFTags.Items.forgeTag("ingots/copper"))
                 .addIngredient(CAFTags.Items.forgeTag("ingots/copper"))
@@ -517,77 +443,66 @@ public class CAFBlastingRecipes {
                         getCAFBlastingCompat(getRIDCompat(CAFItems.BRONZE_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.BRONZE_INGOT.get(), 400, 1000F, 0.5F)
-                .addResultFValueNBT(setResultNBT("deg", 950F))
                 .whenModLoaded("mekanism")
                 .addIngredient(getDusts(Metals.BRONZE, ModID.MEKANISM))
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDFromDustCompat(CAFItems.BRONZE_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.LEAD_INGOT.get(), 400, 327F, 0.1F)
-                .addResultFValueNBT(setResultNBT("deg", 277F))
                 .whenModLoaded("mekanism")
                 .addIngredient(AllItems.CRUSHED_LEAD.get())
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDCompat(CAFItems.LEAD_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.LEAD_INGOT.get(), 400, 327F, 0.1F)
-                .addResultFValueNBT(setResultNBT("deg", 277F))
                 .whenModLoaded("mekanism")
                 .addIngredient(getDusts(Metals.LEAD, ModID.MEKANISM))
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDFromDustCompat(CAFItems.LEAD_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.OSMIUM_INGOT.get(), 400, 3033F, 0.1F)
-                .addResultFValueNBT(setResultNBT("deg", 2983F))
                 .whenModLoaded("mekanism")
                 .addIngredient(AllItems.CRUSHED_OSMIUM.get())
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDCompat(CAFItems.OSMIUM_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.OSMIUM_INGOT.get(), 400, 3033F, 0.1F)
-                .addResultFValueNBT(setResultNBT("deg", 2983F))
                 .whenModLoaded("mekanism")
                 .addIngredient(getDusts(Metals.OSMIUM, ModID.MEKANISM))
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDFromDustCompat(CAFItems.OSMIUM_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.STEEL_INGOT.get(), 400, 1538F, 0.7F)
-                .addResultFValueNBT(setResultNBT("deg", 1488F))
                 .whenModLoaded("mekanism")
                 .addIngredient(getDusts(Metals.STEEL, ModID.MEKANISM))
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDFromDustCompat(CAFItems.STEEL_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.TIN_INGOT.get(), 400, 231F, 0.1F)
-                .addResultFValueNBT(setResultNBT("deg", 181F))
                 .whenModLoaded("mekanism")
                 .addIngredient(AllItems.CRUSHED_TIN.get())
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDCompat(CAFItems.TIN_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.TIN_INGOT.get(), 400, 231F, 0.1F)
-                .addResultFValueNBT(setResultNBT("deg", 181F))
                 .whenModLoaded("mekanism")
                 .addIngredient(getDusts(Metals.TIN, ModID.MEKANISM))
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDFromDustCompat(CAFItems.TIN_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.URANIUM_INGOT.get(), 400, 1132F, 0.1F)
-                .addResultFValueNBT(setResultNBT("deg", 1082F))
                 .whenModLoaded("mekanism")
                 .addIngredient(AllItems.CRUSHED_URANIUM.get())
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDCompat(CAFItems.URANIUM_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.URANIUM_INGOT.get(), 400, 1132F, 0.1F)
-                .addResultFValueNBT(setResultNBT("deg", 1082F))
                 .whenModLoaded("mekanism")
                 .addIngredient(getDusts(Metals.URANIUM, ModID.MEKANISM))
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDFromDustCompat(CAFItems.URANIUM_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.BRONZE_INGOT.get(), 3, 1200, 1083.4F, 1.0F)
-                .addResultFValueNBT(setResultNBT("deg", 1032.4F))
                 .whenModLoaded("thermal")
                 .addIngredient(CAFTags.Items.forgeTag("ingots/tin")).addIngredient(CAFTags.Items.forgeTag("ingots/copper"))
                 .addIngredient(CAFTags.Items.forgeTag("ingots/copper"))
@@ -595,28 +510,24 @@ public class CAFBlastingRecipes {
                         getCAFBlastingCompat(getRIDCompat(CAFItems.BRONZE_INGOT.get(), ModID.THERMAL), ModID.THERMAL));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.BRONZE_INGOT.get(), 800, 1000F, 0.5F)
-                .addResultFValueNBT(setResultNBT("deg", 950F))
                 .whenModLoaded("thermal")
                 .addIngredient(getDusts(Metals.BRONZE, ModID.THERMAL))
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDFromDustCompat(CAFItems.BRONZE_INGOT.get(), ModID.THERMAL), ModID.THERMAL));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.CONSTANTAN_INGOT.get(), 2, 800, 1455F, 0.9F)
-                .addResultFValueNBT(setResultNBT("deg", 1405F))
                 .whenModLoaded("thermal")
                 .addIngredient(CAFTags.Items.forgeTag("ingots/copper")).addIngredient(CAFTags.Items.forgeTag("ingots/nickel"))
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDCompat(CAFItems.CONSTANTAN_INGOT.get(), ModID.THERMAL), ModID.THERMAL));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.ELECTRUM_INGOT.get(), 2, 800, 1064.18F, 0.9F)
-                .addResultFValueNBT(setResultNBT("deg", 1014.18F))
                 .whenModLoaded("thermal")
                 .addIngredient(CAFTags.Items.forgeTag("ingots/gold")).addIngredient(CAFTags.Items.forgeTag("ingots/silver"))
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDCompat(CAFItems.ELECTRUM_INGOT.get(), ModID.THERMAL), ModID.THERMAL));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.INVAR_INGOT.get(), 3, 1200, 1538F, 0.9F)
-                .addResultFValueNBT(setResultNBT("deg", 1488F))
                 .whenModLoaded("thermal")
                 .addIngredient(CAFTags.Items.forgeTag("ingots/iron")).addIngredient(CAFTags.Items.forgeTag("ingots/iron"))
                 .addIngredient(CAFTags.Items.forgeTag("ingots/nickel"))
@@ -624,28 +535,24 @@ public class CAFBlastingRecipes {
                         getCAFBlastingCompat(getRIDCompat(CAFItems.INVAR_INGOT.get(), ModID.THERMAL), ModID.THERMAL));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.LEAD_INGOT.get(), 400, 327F, 0.1F)
-                .addResultFValueNBT(setResultNBT("deg", 277F))
                 .whenModLoaded("thermal")
                 .addIngredient(AllItems.CRUSHED_LEAD.get())
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDCompat(CAFItems.LEAD_INGOT.get(), ModID.THERMAL), ModID.THERMAL));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.NICKEL_INGOT.get(), 400, 1455F, 0.1F)
-                .addResultFValueNBT(setResultNBT("deg", 1405F))
                 .whenModLoaded("thermal")
                 .addIngredient(AllItems.CRUSHED_NICKEL.get())
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDCompat(CAFItems.NICKEL_INGOT.get(), ModID.THERMAL), ModID.THERMAL));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.SILVER_INGOT.get(), 400, 961F, 0.1F)
-                .addResultFValueNBT(setResultNBT("deg", 911F))
                 .whenModLoaded("thermal")
                 .addIngredient(AllItems.CRUSHED_SILVER.get())
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDCompat(CAFItems.SILVER_INGOT.get(), ModID.THERMAL), ModID.THERMAL));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.TIN_INGOT.get(), 400, 231F, 0.1F)
-                .addResultFValueNBT(setResultNBT("deg", 181F))
                 .whenModLoaded("thermal")
                 .addIngredient(AllItems.CRUSHED_TIN.get())
                 .save(pConsumer,
@@ -654,154 +561,132 @@ public class CAFBlastingRecipes {
 
     private static void doubleBlastingCompat(Consumer<FinishedRecipe> pConsumer) {
         BlastingRecipeBuilder.blastingRecipe(CAFItems.ALUMINUM_INGOT.get(), 2, 800, 660F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 610F))
                 .whenModLoaded("immersiveengineering")
                 .addIngredient(AllItems.CRUSHED_BAUXITE.get()).addIngredient(AllItems.CRUSHED_BAUXITE.get())
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDCompat(CAFItems.ALUMINUM_INGOT.get(), ModID.IE), ModID.IE, RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.ALUMINUM_INGOT.get(), 2, 800, 660F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 610F))
                 .whenModLoaded("immersiveengineering")
                 .addIngredient(getDusts(Metals.ALUMINUM, ModID.IE)).addIngredient(getDusts(Metals.ALUMINUM, ModID.IE))
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDFromDustCompat(CAFItems.ALUMINUM_INGOT.get(), ModID.IE), ModID.IE, RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.LEAD_INGOT.get(), 2, 800, 327F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 277F))
                 .whenModLoaded("immersiveengineering")
                 .addIngredient(AllItems.CRUSHED_LEAD.get()).addIngredient(AllItems.CRUSHED_LEAD.get())
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDCompat(CAFItems.LEAD_INGOT.get(), ModID.IE), ModID.IE, RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.NICKEL_INGOT.get(), 2, 800, 1455F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 1405F))
                 .whenModLoaded("immersiveengineering")
                 .addIngredient(AllItems.CRUSHED_NICKEL.get()).addIngredient(AllItems.CRUSHED_NICKEL.get())
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDCompat(CAFItems.NICKEL_INGOT.get(), ModID.IE), ModID.IE, RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.SILVER_INGOT.get(), 2, 800, 961F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 911F))
                 .whenModLoaded("immersiveengineering")
                 .addIngredient(AllItems.CRUSHED_SILVER.get()).addIngredient(AllItems.CRUSHED_SILVER.get())
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDCompat(CAFItems.SILVER_INGOT.get(), ModID.IE), ModID.IE, RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.STEEL_INGOT.get(), 2, 800, 1538F, 1.4F)
-                .addResultFValueNBT(setResultNBT("deg", 1488F))
                 .whenModLoaded("immersiveengineering")
                 .addIngredient(getDusts(Metals.STEEL, ModID.IE)).addIngredient(getDusts(Metals.STEEL, ModID.IE))
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDCompat(CAFItems.STEEL_INGOT.get(), ModID.IE), ModID.IE, RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.URANIUM_INGOT.get(), 2, 800, 1132F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 1082F))
                 .whenModLoaded("immersiveengineering")
                 .addIngredient(AllItems.CRUSHED_URANIUM.get()).addIngredient(AllItems.CRUSHED_URANIUM.get())
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDCompat(CAFItems.URANIUM_INGOT.get(), ModID.IE), ModID.IE, RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.BRONZE_INGOT.get(), 2, 800, 1000F, 1.0F)
-                .addResultFValueNBT(setResultNBT("deg", 950F))
                 .whenModLoaded("mekanism")
                 .addIngredient(getDusts(Metals.BRONZE, ModID.MEKANISM)).addIngredient(getDusts(Metals.BRONZE, ModID.MEKANISM))
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDFromDustCompat(CAFItems.BRONZE_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM, RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.LEAD_INGOT.get(), 2, 800, 327F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 277F))
                 .whenModLoaded("mekanism")
                 .addIngredient(AllItems.CRUSHED_LEAD.get()).addIngredient(AllItems.CRUSHED_LEAD.get())
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDCompat(CAFItems.LEAD_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM, RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.LEAD_INGOT.get(), 2, 800, 327F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 277F))
                 .whenModLoaded("mekanism")
                 .addIngredient(getDusts(Metals.LEAD, ModID.MEKANISM)).addIngredient(getDusts(Metals.LEAD, ModID.MEKANISM))
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDFromDustCompat(CAFItems.LEAD_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM, RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.OSMIUM_INGOT.get(), 2, 800, 3033F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 2983F))
                 .whenModLoaded("mekanism")
                 .addIngredient(AllItems.CRUSHED_OSMIUM.get()).addIngredient(AllItems.CRUSHED_OSMIUM.get())
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDCompat(CAFItems.OSMIUM_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM, RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.OSMIUM_INGOT.get(), 2, 800, 3033F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 2983F))
                 .whenModLoaded("mekanism")
                 .addIngredient(getDusts(Metals.OSMIUM, ModID.MEKANISM)).addIngredient(getDusts(Metals.OSMIUM, ModID.MEKANISM))
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDFromDustCompat(CAFItems.OSMIUM_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM, RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.STEEL_INGOT.get(), 2, 800, 1538F, 1.4F)
-                .addResultFValueNBT(setResultNBT("deg", 1488F))
                 .whenModLoaded("mekanism")
                 .addIngredient(getDusts(Metals.STEEL, ModID.MEKANISM)).addIngredient(getDusts(Metals.STEEL, ModID.MEKANISM))
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDFromDustCompat(CAFItems.STEEL_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM, RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.TIN_INGOT.get(), 2, 800, 231F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 181F))
                 .whenModLoaded("mekanism")
                 .addIngredient(AllItems.CRUSHED_TIN.get()).addIngredient(AllItems.CRUSHED_TIN.get())
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDCompat(CAFItems.TIN_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM, RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.TIN_INGOT.get(), 2, 800, 231F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 181F))
                 .whenModLoaded("mekanism")
                 .addIngredient(getDusts(Metals.TIN, ModID.MEKANISM)).addIngredient(getDusts(Metals.TIN, ModID.MEKANISM))
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDFromDustCompat(CAFItems.TIN_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM, RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.URANIUM_INGOT.get(), 2, 800, 1132F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 1082F))
                 .whenModLoaded("mekanism")
                 .addIngredient(AllItems.CRUSHED_URANIUM.get()).addIngredient(AllItems.CRUSHED_URANIUM.get())
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDCompat(CAFItems.URANIUM_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM, RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.URANIUM_INGOT.get(), 2, 800, 1132F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 1082F))
                 .whenModLoaded("mekanism")
                 .addIngredient(getDusts(Metals.URANIUM, ModID.MEKANISM)).addIngredient(getDusts(Metals.URANIUM, ModID.MEKANISM))
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDFromDustCompat(CAFItems.URANIUM_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM, RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.BRONZE_INGOT.get(), 2, 800, 1000F, 1.0F)
-                .addResultFValueNBT(setResultNBT("deg", 950F))
                 .whenModLoaded("thermal")
                 .addIngredient(getDusts(Metals.BRONZE, ModID.THERMAL)).addIngredient(getDusts(Metals.BRONZE, ModID.THERMAL))
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDFromDustCompat(CAFItems.BRONZE_INGOT.get(), ModID.THERMAL), ModID.THERMAL, RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.LEAD_INGOT.get(), 2, 800, 327F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 277F))
                 .whenModLoaded("thermal")
                 .addIngredient(AllItems.CRUSHED_LEAD.get()).addIngredient(AllItems.CRUSHED_LEAD.get())
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDCompat(CAFItems.LEAD_INGOT.get(), ModID.THERMAL), ModID.THERMAL, RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.NICKEL_INGOT.get(), 2, 800, 1455F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 1405F))
                 .whenModLoaded("thermal")
                 .addIngredient(AllItems.CRUSHED_NICKEL.get()).addIngredient(AllItems.CRUSHED_NICKEL.get())
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDCompat(CAFItems.NICKEL_INGOT.get(), ModID.THERMAL), ModID.THERMAL, RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.SILVER_INGOT.get(), 2, 800, 961F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 911F))
                 .whenModLoaded("thermal")
                 .addIngredient(AllItems.CRUSHED_SILVER.get()).addIngredient(AllItems.CRUSHED_SILVER.get())
                 .save(pConsumer,
                         getCAFBlastingCompat(getRIDCompat(CAFItems.SILVER_INGOT.get(), ModID.THERMAL), ModID.THERMAL, RecipeType.DOUBLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.TIN_INGOT.get(), 2, 800, 231F, 0.2F)
-                .addResultFValueNBT(setResultNBT("deg", 181F))
                 .whenModLoaded("thermal")
                 .addIngredient(AllItems.CRUSHED_TIN.get()).addIngredient(AllItems.CRUSHED_TIN.get())
                 .save(pConsumer,
@@ -811,7 +696,6 @@ public class CAFBlastingRecipes {
 
     private static void tripleBlastingCompat(Consumer<FinishedRecipe> pConsumer) {
         BlastingRecipeBuilder.blastingRecipe(CAFItems.ALUMINUM_INGOT.get(), 3, 1200, 660F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 610F))
                 .whenModLoaded("immersiveengineering")
                 .addIngredient(AllItems.CRUSHED_BAUXITE.get()).addIngredient(AllItems.CRUSHED_BAUXITE.get())
                 .addIngredient(AllItems.CRUSHED_BAUXITE.get())
@@ -819,7 +703,6 @@ public class CAFBlastingRecipes {
                         getCAFBlastingCompat(getRIDCompat(CAFItems.ALUMINUM_INGOT.get(), ModID.IE), ModID.IE, RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.ALUMINUM_INGOT.get(), 3, 1200, 660F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 610F))
                 .whenModLoaded("immersiveengineering")
                 .addIngredient(getDusts(Metals.ALUMINUM, ModID.IE)).addIngredient(getDusts(Metals.ALUMINUM, ModID.IE))
                 .addIngredient(getDusts(Metals.ALUMINUM, ModID.IE))
@@ -827,7 +710,6 @@ public class CAFBlastingRecipes {
                         getCAFBlastingCompat(getRIDFromDustCompat(CAFItems.ALUMINUM_INGOT.get(), ModID.IE), ModID.IE, RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.LEAD_INGOT.get(), 3, 1200, 327F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 277F))
                 .whenModLoaded("immersiveengineering")
                 .addIngredient(AllItems.CRUSHED_LEAD.get()).addIngredient(AllItems.CRUSHED_LEAD.get())
                 .addIngredient(AllItems.CRUSHED_LEAD.get())
@@ -835,7 +717,6 @@ public class CAFBlastingRecipes {
                         getCAFBlastingCompat(getRIDCompat(CAFItems.LEAD_INGOT.get(), ModID.IE), ModID.IE, RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.NICKEL_INGOT.get(), 3, 1200, 1455F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 1405F))
                 .whenModLoaded("immersiveengineering")
                 .addIngredient(AllItems.CRUSHED_NICKEL.get()).addIngredient(AllItems.CRUSHED_NICKEL.get())
                 .addIngredient(AllItems.CRUSHED_NICKEL.get())
@@ -843,7 +724,6 @@ public class CAFBlastingRecipes {
                         getCAFBlastingCompat(getRIDCompat(CAFItems.NICKEL_INGOT.get(), ModID.IE), ModID.IE, RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.SILVER_INGOT.get(), 3, 1200, 961F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 911F))
                 .whenModLoaded("immersiveengineering")
                 .addIngredient(AllItems.CRUSHED_SILVER.get()).addIngredient(AllItems.CRUSHED_SILVER.get())
                 .addIngredient(AllItems.CRUSHED_SILVER.get())
@@ -851,7 +731,6 @@ public class CAFBlastingRecipes {
                         getCAFBlastingCompat(getRIDCompat(CAFItems.SILVER_INGOT.get(), ModID.IE), ModID.IE, RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.STEEL_INGOT.get(), 3, 1200, 1538F, 2.1F)
-                .addResultFValueNBT(setResultNBT("deg", 1488F))
                 .whenModLoaded("immersiveengineering")
                 .addIngredient(getDusts(Metals.STEEL, ModID.IE)).addIngredient(getDusts(Metals.STEEL, ModID.IE))
                 .addIngredient(getDusts(Metals.STEEL, ModID.IE))
@@ -859,7 +738,6 @@ public class CAFBlastingRecipes {
                         getCAFBlastingCompat(getRIDCompat(CAFItems.STEEL_INGOT.get(), ModID.IE), ModID.IE, RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.URANIUM_INGOT.get(), 3, 1200, 1132F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 1082F))
                 .whenModLoaded("immersiveengineering")
                 .addIngredient(AllItems.CRUSHED_URANIUM.get()).addIngredient(AllItems.CRUSHED_URANIUM.get())
                 .addIngredient(AllItems.CRUSHED_URANIUM.get())
@@ -867,7 +745,6 @@ public class CAFBlastingRecipes {
                         getCAFBlastingCompat(getRIDCompat(CAFItems.URANIUM_INGOT.get(), ModID.IE), ModID.IE, RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.BRONZE_INGOT.get(), 3, 800, 1000F, 1.5F)
-                .addResultFValueNBT(setResultNBT("deg", 950F))
                 .whenModLoaded("mekanism")
                 .addIngredient(getDusts(Metals.BRONZE, ModID.MEKANISM)).addIngredient(getDusts(Metals.BRONZE, ModID.MEKANISM))
                 .addIngredient(getDusts(Metals.BRONZE, ModID.MEKANISM))
@@ -875,7 +752,6 @@ public class CAFBlastingRecipes {
                         getCAFBlastingCompat(getRIDFromDustCompat(CAFItems.BRONZE_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM, RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.LEAD_INGOT.get(), 3, 800, 327F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 277F))
                 .whenModLoaded("mekanism")
                 .addIngredient(AllItems.CRUSHED_LEAD.get()).addIngredient(AllItems.CRUSHED_LEAD.get())
                 .addIngredient(AllItems.CRUSHED_LEAD.get())
@@ -883,7 +759,6 @@ public class CAFBlastingRecipes {
                         getCAFBlastingCompat(getRIDCompat(CAFItems.LEAD_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM, RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.LEAD_INGOT.get(), 3, 800, 327F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 277F))
                 .whenModLoaded("mekanism")
                 .addIngredient(getDusts(Metals.LEAD, ModID.MEKANISM)).addIngredient(getDusts(Metals.LEAD, ModID.MEKANISM))
                 .addIngredient(getDusts(Metals.LEAD, ModID.MEKANISM))
@@ -891,7 +766,6 @@ public class CAFBlastingRecipes {
                         getCAFBlastingCompat(getRIDFromDustCompat(CAFItems.LEAD_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM, RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.OSMIUM_INGOT.get(), 3, 800, 3033F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 2983F))
                 .whenModLoaded("mekanism")
                 .addIngredient(AllItems.CRUSHED_OSMIUM.get()).addIngredient(AllItems.CRUSHED_OSMIUM.get())
                 .addIngredient(AllItems.CRUSHED_OSMIUM.get())
@@ -899,7 +773,6 @@ public class CAFBlastingRecipes {
                         getCAFBlastingCompat(getRIDCompat(CAFItems.OSMIUM_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM, RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.OSMIUM_INGOT.get(), 3, 800, 3033F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 2983F))
                 .whenModLoaded("mekanism")
                 .addIngredient(getDusts(Metals.OSMIUM, ModID.MEKANISM)).addIngredient(getDusts(Metals.OSMIUM, ModID.MEKANISM))
                 .addIngredient(getDusts(Metals.OSMIUM, ModID.MEKANISM))
@@ -907,7 +780,6 @@ public class CAFBlastingRecipes {
                         getCAFBlastingCompat(getRIDFromDustCompat(CAFItems.OSMIUM_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM, RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.STEEL_INGOT.get(), 3, 800, 1538F, 2.1F)
-                .addResultFValueNBT(setResultNBT("deg", 1488F))
                 .whenModLoaded("mekanism")
                 .addIngredient(getDusts(Metals.STEEL, ModID.MEKANISM)).addIngredient(getDusts(Metals.STEEL, ModID.MEKANISM))
                 .addIngredient(getDusts(Metals.STEEL, ModID.MEKANISM))
@@ -915,7 +787,6 @@ public class CAFBlastingRecipes {
                         getCAFBlastingCompat(getRIDFromDustCompat(CAFItems.STEEL_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM, RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.TIN_INGOT.get(), 3, 800, 231F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 181F))
                 .whenModLoaded("mekanism")
                 .addIngredient(AllItems.CRUSHED_TIN.get()).addIngredient(AllItems.CRUSHED_TIN.get())
                 .addIngredient(AllItems.CRUSHED_TIN.get())
@@ -923,7 +794,6 @@ public class CAFBlastingRecipes {
                         getCAFBlastingCompat(getRIDCompat(CAFItems.TIN_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM, RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.TIN_INGOT.get(), 3, 800, 231F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 181F))
                 .whenModLoaded("mekanism")
                 .addIngredient(getDusts(Metals.TIN, ModID.MEKANISM)).addIngredient(getDusts(Metals.TIN, ModID.MEKANISM))
                 .addIngredient(getDusts(Metals.TIN, ModID.MEKANISM))
@@ -931,7 +801,6 @@ public class CAFBlastingRecipes {
                         getCAFBlastingCompat(getRIDFromDustCompat(CAFItems.TIN_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM, RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.URANIUM_INGOT.get(), 3, 800, 1132F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 1082F))
                 .whenModLoaded("mekanism")
                 .addIngredient(AllItems.CRUSHED_URANIUM.get()).addIngredient(AllItems.CRUSHED_URANIUM.get())
                 .addIngredient(AllItems.CRUSHED_URANIUM.get())
@@ -939,7 +808,6 @@ public class CAFBlastingRecipes {
                         getCAFBlastingCompat(getRIDCompat(CAFItems.URANIUM_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM, RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.URANIUM_INGOT.get(), 3, 800, 1132F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 1082F))
                 .whenModLoaded("mekanism")
                 .addIngredient(getDusts(Metals.URANIUM, ModID.MEKANISM)).addIngredient(getDusts(Metals.URANIUM, ModID.MEKANISM))
                 .addIngredient(getDusts(Metals.URANIUM, ModID.MEKANISM))
@@ -947,7 +815,6 @@ public class CAFBlastingRecipes {
                         getCAFBlastingCompat(getRIDFromDustCompat(CAFItems.URANIUM_INGOT.get(), ModID.MEKANISM), ModID.MEKANISM, RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.BRONZE_INGOT.get(), 3, 1200, 1000F, 1.5F)
-                .addResultFValueNBT(setResultNBT("deg", 950F))
                 .whenModLoaded("thermal")
                 .addIngredient(getDusts(Metals.BRONZE, ModID.THERMAL)).addIngredient(getDusts(Metals.BRONZE, ModID.THERMAL))
                 .addIngredient(getDusts(Metals.BRONZE, ModID.THERMAL))
@@ -955,7 +822,6 @@ public class CAFBlastingRecipes {
                         getCAFBlastingCompat(getRIDFromDustCompat(CAFItems.BRONZE_INGOT.get(), ModID.THERMAL), ModID.THERMAL, RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.LEAD_INGOT.get(), 3, 1200, 327F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 277F))
                 .whenModLoaded("thermal")
                 .addIngredient(AllItems.CRUSHED_LEAD.get()).addIngredient(AllItems.CRUSHED_LEAD.get())
                 .addIngredient(AllItems.CRUSHED_LEAD.get())
@@ -963,7 +829,6 @@ public class CAFBlastingRecipes {
                         getCAFBlastingCompat(getRIDCompat(CAFItems.LEAD_INGOT.get(), ModID.THERMAL), ModID.THERMAL, RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.NICKEL_INGOT.get(), 3, 1200, 1455F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 1405F))
                 .whenModLoaded("thermal")
                 .addIngredient(AllItems.CRUSHED_NICKEL.get()).addIngredient(AllItems.CRUSHED_NICKEL.get())
                 .addIngredient(AllItems.CRUSHED_NICKEL.get())
@@ -971,7 +836,6 @@ public class CAFBlastingRecipes {
                         getCAFBlastingCompat(getRIDCompat(CAFItems.NICKEL_INGOT.get(), ModID.THERMAL), ModID.THERMAL, RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.SILVER_INGOT.get(), 3, 1200, 961F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 911F))
                 .whenModLoaded("thermal")
                 .addIngredient(AllItems.CRUSHED_SILVER.get()).addIngredient(AllItems.CRUSHED_SILVER.get())
                 .addIngredient(AllItems.CRUSHED_SILVER.get())
@@ -979,7 +843,6 @@ public class CAFBlastingRecipes {
                         getCAFBlastingCompat(getRIDCompat(CAFItems.SILVER_INGOT.get(), ModID.THERMAL), ModID.THERMAL, RecipeType.TRIPLE));
 
         BlastingRecipeBuilder.blastingRecipe(CAFItems.TIN_INGOT.get(), 3, 1200, 231F, 0.3F)
-                .addResultFValueNBT(setResultNBT("deg", 181F))
                 .whenModLoaded("thermal")
                 .addIngredient(AllItems.CRUSHED_TIN.get()).addIngredient(AllItems.CRUSHED_TIN.get())
                 .addIngredient(AllItems.CRUSHED_TIN.get())

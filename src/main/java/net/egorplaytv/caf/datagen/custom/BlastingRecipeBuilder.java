@@ -1,8 +1,10 @@
 package net.egorplaytv.caf.datagen.custom;
 
 import com.google.common.collect.Lists;
+import com.google.common.collect.Maps;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonObject;
+import net.egorplaytv.caf.item.custom.MetalItem;
 import net.egorplaytv.caf.recipe.MarbleFurnaceRecipe;
 import net.minecraft.advancements.CriterionTriggerInstance;
 import net.minecraft.data.recipes.FinishedRecipe;
@@ -36,36 +38,62 @@ public class BlastingRecipeBuilder implements RecipeBuilder {
     private final float experience;
     private final List<ICondition> recipeConditions = new ArrayList<>();
 
-    public BlastingRecipeBuilder(Item result, int count, int time, float degree, float experience) {
+    public BlastingRecipeBuilder(Item result, int count, int time, float degree, float experience, boolean hasResultDegNBT) {
         this.result = result;
         this.count = count;
         this.blastingTime = time;
         this.blastingDeg = degree;
         this.experience = experience;
+        if (hasResultDegNBT)
+            this.addResultFValueNBT(Maps.immutableEntry("deg", (Math.round((degree - 50) * 100) / 100F)));
+    }
+
+    public static BlastingRecipeBuilder blastingRecipe(Item result, int count, int time, float degree, float experience, boolean hasResultDegNBT) {
+        return new BlastingRecipeBuilder(result, count, time, degree, experience, hasResultDegNBT);
+    }
+
+    public static BlastingRecipeBuilder blastingRecipe(Item result, int count, int time, float degree, boolean hasResultDegNBT) {
+        return new BlastingRecipeBuilder(result, count, time, degree, 0.0F, hasResultDegNBT);
+    }
+
+    public static BlastingRecipeBuilder blastingRecipe(Item result, int time, float degree, float experience, boolean hasResultDegNBT) {
+        return new BlastingRecipeBuilder(result, 1, time, degree, experience, hasResultDegNBT);
+    }
+
+    public static BlastingRecipeBuilder blastingRecipe(Item result, int time, float degree, boolean hasResultDegNBT) {
+        return new BlastingRecipeBuilder(result, 1, time, degree, 0.0F, hasResultDegNBT);
+    }
+
+    public static BlastingRecipeBuilder blastingRecipe(Item result, int count, boolean hasResultDegNBT) {
+        return new BlastingRecipeBuilder(result, count, 200, 100, 0.0F, hasResultDegNBT);
+    }
+
+    public static BlastingRecipeBuilder blastingRecipe(Item result, boolean hasResultDegNBT) {
+        return new BlastingRecipeBuilder(result, 1, 200, 100, 0.0F, hasResultDegNBT);
     }
 
     public static BlastingRecipeBuilder blastingRecipe(Item result, int count, int time, float degree, float experience) {
-        return new BlastingRecipeBuilder(result, count, time, degree, experience);
+        return new BlastingRecipeBuilder(result, count, time, degree, experience, result instanceof MetalItem);
     }
 
     public static BlastingRecipeBuilder blastingRecipe(Item result, int count, int time, float degree) {
-        return new BlastingRecipeBuilder(result, count, time, degree, 0.0F);
+        return new BlastingRecipeBuilder(result, count, time, degree, 0.0F, result instanceof MetalItem);
     }
 
     public static BlastingRecipeBuilder blastingRecipe(Item result, int time, float degree, float experience) {
-        return new BlastingRecipeBuilder(result, 1, time, degree, experience);
+        return new BlastingRecipeBuilder(result, 1, time, degree, experience, result instanceof MetalItem);
     }
 
     public static BlastingRecipeBuilder blastingRecipe(Item result, int time, float degree) {
-        return new BlastingRecipeBuilder(result, 1, time, degree, 0.0F);
+        return new BlastingRecipeBuilder(result, 1, time, degree, 0.0F, result instanceof MetalItem);
     }
 
     public static BlastingRecipeBuilder blastingRecipe(Item result, int count) {
-        return new BlastingRecipeBuilder(result, count, 200, 100, 0.0F);
+        return new BlastingRecipeBuilder(result, count, 200, 100, 0.0F, result instanceof MetalItem);
     }
 
     public static BlastingRecipeBuilder blastingRecipe(Item result) {
-        return new BlastingRecipeBuilder(result, 1, 200, 100, 0.0F);
+        return new BlastingRecipeBuilder(result, 1, 200, 100, 0.0F, result instanceof MetalItem);
     }
 
     public BlastingRecipeBuilder addResultFValueNBT(Map.Entry<String, Float> nbt) {

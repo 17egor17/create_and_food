@@ -49,6 +49,12 @@ public class TextUtils {
     public static MutableComponent getModTranslation(String key, Object... args) {
         return new TranslatableComponent(MOD_ID + "." + key, args);
     }
+    public static MutableComponent getModItemTranslation(String key, Object... args) {
+        return new TranslatableComponent("item." + MOD_ID + "." + key, args);
+    }
+    public static MutableComponent getKeyMaterialTranslation(String key, Object... args) {
+        return new TranslatableComponent("tooltip." +MOD_ID + ".key.material." + key, args);
+    }
     public static MutableComponent getUnitsTranslation(String key, Object... args) {
         return new TranslatableComponent(MOD_ID + ".generic.unit." + key, args);
     }

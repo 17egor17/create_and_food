@@ -172,8 +172,8 @@ public class CAFBlocks {
     public static final RegistryObject<FurnitureCutterBlock> FURNITURE_CUTTER = registryBlock("furniture_cutter",
             () -> new FurnitureCutterBlock(BlockBehaviour.Properties.of(Material.STONE).strength(2.0F)
                     .sound(SoundType.STONE).requiresCorrectToolForDrops()), CAFCreativeModeTab.CREATE_AND_FOOD_DECORATIVE);
-    public static final RegistryObject<MarbleBlastFurnaceBlock> MARBLE_BLAST_FURNACE = registryBlock("marble_black_galaxy_blast_furnace",
-            () -> new MarbleBlastFurnaceBlock(BlockBehaviour.Properties.of(Material.STONE).strength(2.0F)
+    public static final RegistryObject<BlackMarbleBlastFurnaceBlock> MARBLE_BLAST_FURNACE = registryBlock("marble_black_galaxy_blast_furnace",
+            () -> new BlackMarbleBlastFurnaceBlock(BlockBehaviour.Properties.of(Material.STONE).strength(2.0F)
                     .sound(SoundType.STONE).requiresCorrectToolForDrops().lightLevel(litBlockEmission(13))),
             CAFCreativeModeTab.CREATE_AND_FOOD_DECORATIVE);
     public static final RegistryObject<BarrelBlock> OAK_BARREL = registryBlock("oak_barrel",
@@ -349,10 +349,10 @@ public class CAFBlocks {
     public static BlockEntry<CAFCogWheelBlock> STEEL_COGWHEEL;
     public static BlockEntry<CAFCogWheelBlock> LARGE_STEEL_COGWHEEL;
     public static final BlockEntry<SlidingDoorBlock> STEEL_DOOR;
-    public static final RegistryObject<Block> STEEL_LAMP_BLOCK = registryBlock("steel_ruby_lamp_block",
+    public static final RegistryObject<Block> RUBY_LAMP_IN_STEEL_CASING = registryBlock("ruby_lamp_in_steel_casing",
             () -> new RedstoneLampBlock(BlockBehaviour.Properties.of(Material.METAL).strength(2.0F)
                     .lightLevel(litBlockEmission(15))
-                    .sound(CAFSounds.STEEL_RUBY_LAMP).requiresCorrectToolForDrops()), CAFCreativeModeTab.CREATE_AND_FOOD_DECORATIVE);
+                    .sound(CAFSounds.RUBY_LAMP_IN_STEEL_CASING).requiresCorrectToolForDrops()), CAFCreativeModeTab.CREATE_AND_FOOD_DECORATIVE);
     public static final RegistryObject<Block> RUBY_ORE = registryBlock("ruby_ore",
             () -> new Block(BlockBehaviour.Properties.of(Material.STONE).strength(3.0F, 3.0F)
                     .requiresCorrectToolForDrops()), CAFCreativeModeTab.CREATE_AND_FOOD_DECORATIVE);
@@ -433,16 +433,6 @@ public class CAFBlocks {
 
     public static final RegistryObject<FloodedRichSoilFarmlandBlock> FLOODED_RICH_SOIL_FARMLAND = registryBlock("flooded_rich_soil_farmland",
             () -> new FloodedRichSoilFarmlandBlock(BlockBehaviour.Properties.copy(Blocks.FARMLAND)), CreativeModeTab.TAB_SEARCH);
-
-    public static final RegistryObject<VaseBlock> NIXIE_VASE = registryBlock("nixie_vase",
-            () -> new VaseBlock(BlockBehaviour.Properties.of(Material.GLASS).noCollission()),
-            CAFCreativeModeTab.CREATE_AND_FOOD_DECORATIVE);
-    public static final RegistryObject<VaseBlock> NIXIE_VASE_PERLIN_PINK = registryBlock("nixie_vase_perlin_pink",
-            () -> new VaseBlock(BlockBehaviour.Properties.of(Material.GLASS).noCollission()),
-            CAFCreativeModeTab.CREATE_AND_FOOD_DECORATIVE);
-    public static final RegistryObject<VaseBlock> NIXIE_VASE_BLACK_GALAXY = registryBlock("nixie_vase_black_galaxy",
-            () -> new VaseBlock(BlockBehaviour.Properties.of(Material.GLASS).noCollission()),
-            CAFCreativeModeTab.CREATE_AND_FOOD_DECORATIVE);
     
 
     public static final RegistryObject<SaplingBlock> ALMOND_SAPLING = registryBlock("almond_sapling",

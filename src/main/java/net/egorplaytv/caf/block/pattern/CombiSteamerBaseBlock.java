@@ -1,6 +1,5 @@
 package net.egorplaytv.caf.block.pattern;
 
-import net.egorplaytv.caf.block.pattern.interfaces.ICombiSteamerBlock;
 import net.egorplaytv.caf.block.praperties.CAFBlockStateProperties;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.item.context.BlockPlaceContext;
@@ -17,13 +16,13 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 
 import java.util.Random;
 
-public abstract class CombiSteamerBaseBlock extends BaseEntityBlock implements ICombiSteamerBlock {
+public abstract class CombiSteamerBaseBlock extends BaseEntityBlock {
     public static final DirectionProperty FACING = BlockStateProperties.HORIZONTAL_FACING;
-    public static final BooleanProperty COMPLETED = CAFBlockStateProperties.COMPLETED;
+    public static final BooleanProperty ASSEMBLED = CAFBlockStateProperties.ASSEMBLED;
 
     public CombiSteamerBaseBlock(Properties pProperties) {
         super(pProperties);
-        this.defaultBlockState().setValue(COMPLETED, Boolean.valueOf(false));
+        this.defaultBlockState().setValue(ASSEMBLED, Boolean.valueOf(false));
     }
 
     private static final VoxelShape SHAPE = box(0,0,0,16,16,16);
@@ -38,7 +37,7 @@ public abstract class CombiSteamerBaseBlock extends BaseEntityBlock implements I
     @Override
     public BlockState getStateForPlacement(BlockPlaceContext pContext) {
         return this.defaultBlockState().setValue(FACING, pContext.getHorizontalDirection().getOpposite())
-                .setValue(COMPLETED, Boolean.valueOf(false));
+                .setValue(ASSEMBLED, Boolean.valueOf(false));
     }
     @Override
     public BlockState rotate(BlockState pState, Rotation pRotation) {
@@ -61,12 +60,8 @@ public abstract class CombiSteamerBaseBlock extends BaseEntityBlock implements I
         super.animateTick(pState, pLevel, pPos, pRandom);
     }
 
-    public boolean getComplete(BlockState state) {
-        return state.getValue(COMPLETED);
-    }
-
     @Override
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> pBuilder) {
-        pBuilder.add(FACING, COMPLETED);
+        pBuilder.add(FACING, ASSEMBLED);
     }
 }
