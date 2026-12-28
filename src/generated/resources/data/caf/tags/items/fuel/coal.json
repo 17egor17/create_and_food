@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:coals",
+    "#forge:dusts/coal",
+    "minecraft:coal_block",
+    "caf:alloy_souls_nugget",
+    "caf:alloy_souls",
+    "caf:alloy_souls_ingot",
+    "caf:alloy_souls_sheet",
+    "create:blaze_cake"
+  ]
+}
